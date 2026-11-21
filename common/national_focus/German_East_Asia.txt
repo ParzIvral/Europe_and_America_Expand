@@ -6151,13 +6151,7 @@ focus_tree = {
 				add_manpower = -2000
 				add_compliance = 20
 				add_resistance = 10
-				add_state_modifier = {
-					modifier = {
-						local_manpower = 0.1
-						monthly_population = -0.05
-						state_production_speed_buildings_factor = 0.05
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_schorner_labor_law_state_modifier }
 			}
 
 			hidden_effect = {
@@ -8786,13 +8780,7 @@ focus_tree = {
 						state = 333
 					}
 				}
-				add_state_modifier = {
-					modifier = { 
-						local_building_slots = 1
-						local_factory_energy_consumption = -0.15
-						local_factories = 0.1
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_urban_electrification_state_modifier }
 			}
 			if = {
 				limit = {
@@ -8801,13 +8789,7 @@ focus_tree = {
 					}
 				}
 				1020 = {
-					add_state_modifier = {
-						modifier = { 
-							local_building_slots = 1
-							local_factory_energy_consumption = -0.15
-							local_factories = 0.1
-						}
-					}
+					add_dynamic_modifier = { modifier = GEA_urban_electrification_state_modifier }
 				}
 			}
 			if = {
@@ -8817,13 +8799,7 @@ focus_tree = {
 					}
 				}
 				289 = {
-					add_state_modifier = {
-						modifier = { 
-							local_building_slots = 1
-							local_factory_energy_consumption = -0.15
-							local_factories = 0.1
-						}
-					}
+					add_dynamic_modifier = { modifier = GEA_urban_electrification_state_modifier }
 				}
 			}
 		}
@@ -9798,13 +9774,7 @@ focus_tree = {
 					limit = {
 						is_core_of = LEP
 					}
-					add_state_modifier = {
-						modifier = { 
-							local_supplies = 0.12
-							local_supplies_for_controller = 0.05
-							enemy_attrition = 0.08
-						}
-					}
+					add_dynamic_modifier = { modifier = GEA_eastern_railway_security_state_modifier }
 				}
 			}			
 		}
@@ -16058,12 +16028,7 @@ focus_tree = {
 					level = 3
 					instant_build = yes
 				}
-				add_state_modifier = {
-					modifier = {
-						state_production_speed_dockyard_factor = 0.10    #海军船坞建造速度
-						state_production_speed_naval_base_factor = 0.10  #海军基地建造速度
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_oriental_port_expansion_state_modifier }
 			}
 		}
 		search_filters = { FOCUS_FILTER_NAVY_BONUS }
@@ -20962,13 +20927,7 @@ focus_tree = {
 				add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
 				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
 				add_building_construction = { type = dockyard level = 1 instant_build = yes }
-				add_state_modifier = {
-					modifier = {
-						state_production_speed_industrial_complex_factor = 0.20
-						state_production_speed_arms_factory_factor = 0.20
-						state_production_speed_dockyard_factor = 0.20
-					}
-				}	
+				add_dynamic_modifier = { modifier = GEA_colonial_industrial_development_state_modifier }
 			}
 		}	
 	}

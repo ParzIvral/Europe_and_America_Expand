@@ -3315,7 +3315,6 @@ country_event = { # PSA / AUS & CSA / AUS  at peace, PSA still at war with CSA
 
 country_event = { # Pacific States declares revolution against MacArthur
 	id = amcivwar.8
-	immediate = {log = "[GetDateText]: [Root.GetName]: event amcivwar.8"}
 	title = amcivwar.8.t
 	desc = amcivwar.8.d
 	picture = GFX_report_event_CAL_golden_gate_crowd
@@ -3325,7 +3324,9 @@ country_event = { # Pacific States declares revolution against MacArthur
 	is_triggered_only = yes
 
 	immediate = {
+		log = "[GetDateText]: [Root.GetName]: event amcivwar.8"
 		USA_release_CAL = yes
+		USA_ACW_transfer_CAL_commanders = yes
 	}
 
 	option = {

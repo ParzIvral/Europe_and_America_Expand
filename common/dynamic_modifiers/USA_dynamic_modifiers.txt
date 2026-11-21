@@ -428,3 +428,89 @@ USA_germany_reconstruction_modifier = {
 	production_speed_industrial_complex_factor = USA_germany_reconstruction_industrial_speed_factor
 	industrial_capacity_factory = USA_germany_reconstruction_factory_output_factor
 }
+
+# Named state modifiers migrated from inline effects; intentionally no icon.
+USA_patriotic_youth_defense_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	army_speed_factor_for_controller = 0.1
+	enemy_attrition = 0.05
+	local_org_regain = 0.1
+}
+
+USA_new_england_development_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_manpower = 0.2
+	local_resources_factor = 0.15
+}
+
+USA_new_england_civic_mobilization_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	mobilization_speed = 0.05
+	recruitable_population_factor = 0.10
+}
+
+USA_new_england_industrial_crown_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_factories = 0.15
+	local_resources = 0.1
+}
+
+USA_new_york_reconstruction_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_manpower = 0.2
+	local_supplies = 0.3
+	state_production_speed_buildings_factor = 0.15
+}
+
+USA_new_york_urban_renewal_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	attrition_for_controller = -0.15
+	local_factory_energy_consumption = -0.35
+	mobilization_speed = 0.1
+}
+
+USA_new_york_security_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	resistance_damage_to_garrison = -0.5
+	recruitable_population_factor = 0.3
+}
+
+USA_fifth_avenue_commercial_growth_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_factories = 0.1
+	local_building_slots_factor = 0.1
+}
+
+USA_skyscraper_construction_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	state_production_speed_buildings_factor = 0.1
+}
+
+USA_broadway_cultural_revival_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_org_regain = 0.05
+}
+
+USA_new_york_immigration_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_manpower = 0.2
+}
+
+USA_atlantic_coastal_defense_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	state_coastal_bunker_max_level_terrain_limit = 5
+	state_production_speed_coastal_bunker_factor = 0.2
+	state_production_speed_naval_base_factor = 0.2
+}

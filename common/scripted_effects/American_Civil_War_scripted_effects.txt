@@ -305,23 +305,6 @@ USA_release_CSA = {
 		set_country_flag = Paul_Mattick_dead
 		set_country_flag = John_Abt_dead
 
-		USA_Smedley_Butler = {
-			set_nationality = CSA
-			set_portraits = { #在角色范围内
-				army = {
-					large = "gfx/leaders/CSA/Portrait_CSA_smedly_butler_G.png" 
-				}
-   			}
-		}
-		USA_Herbert_Charles_Heitke = {
-			set_nationality = CSA
-			set_portraits = { #在角色范围内
-				army = {
-					large = "gfx/leaders/CSA/Portrait_CSA_herbert_holdridge.png" 
-				}
-   			}
-		}
-
 
 		CSA = {
 			load_oob = "USA_civil_war_csa_army"
@@ -670,6 +653,7 @@ USA_release_CSA = {
 			target_country = CSA
 			character = CSA_John_Henry_Manley
 		}
+		USA_ACW_transfer_CSA_commanders = yes
 	}
 }
 
@@ -2060,19 +2044,6 @@ USA_release_CAL = {
 			}
 			add_claim_by = CAL
 		}
-		USA_Walter_Krueger = {
-			set_nationality = CAL 
-		}
-		USA_Lesley_J_McNair = {
-			set_nationality = CAL 
-		}
-		USA_Henry_Arnold = {
-			set_nationality = CAL 
-		}
-		USA_George_Marshall = {
-			set_nationality = CAL 
-		}
-
 		set_country_flag = Glen_H_Taylor_dead
 		set_country_flag = Henry_Wallace_dead
 		set_country_flag = Philip_La_Follette_dead
@@ -2329,6 +2300,7 @@ USA_release_CAL = {
 			target_country = CAL
 			character = CAL_John_Garand
 		}
+		USA_ACW_transfer_CAL_commanders = yes
 	}
 }
 
@@ -6813,6 +6785,22 @@ USA_resistance_black_nationalist_effect = {
 			}
 		}
 	}
+}
+
+CAL_Start_Separatist_Malaise = {
+	if = {
+		limit = {
+			NOR = {
+				has_country_flag = CAL_separatist_malaise_started
+				has_idea = CAL_Great_Western_Malaise1
+				has_idea = CAL_Great_Western_Malaise2
+				has_idea = CAL_Great_Western_Malaise3
+				has_idea = CAL_Great_Western_Malaise4
+			}
+		}
+		add_ideas = CAL_Great_Western_Malaise1
+	}
+	hidden_effect = { set_country_flag = CAL_separatist_malaise_started }
 }
 
 CAL_Malaise_Removal = {

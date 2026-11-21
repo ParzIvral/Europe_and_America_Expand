@@ -1514,6 +1514,26 @@ PBC = {
 	color_ui = rgb { 155 13 20 }
 }
 BOL_PBC = {
+	color = rgb { 125 33 129 }
+	color_ui = rgb { 125 33 129 }
+}
+
+PBC_chakana = {
+	color = rgb { 155 13 20 }
+	color_ui = rgb { 155 13 20 }
+}
+
+PBC_inca = {
+	color = rgb { 155 13 20 }
+	color_ui = rgb { 155 13 20 }
+}
+
+PBC_quecha = {
+	color = rgb { 155 13 20 }
+	color_ui = rgb { 155 13 20 }
+}
+
+PBC_wiphala = {
 	color = rgb { 155 13 20 }
 	color_ui = rgb { 155 13 20 }
 }
@@ -2011,6 +2031,41 @@ USA_america_50 = {
 }
 
 USA_america_51 = {
+	color = rgb { 20 133 237 }
+	color_ui = rgb { 87 160 255 }
+}
+
+USA_america_navy1 = {
+	color = rgb { 20 133 237 }
+	color_ui = rgb { 87 160 255 }
+}
+
+USA_america_navy1_49 = {
+	color = rgb { 20 133 237 }
+	color_ui = rgb { 87 160 255 }
+}
+
+USA_america_navy1_50 = {
+	color = rgb { 20 133 237 }
+	color_ui = rgb { 87 160 255 }
+}
+
+USA_america_navy1_51 = {
+	color = rgb { 20 133 237 }
+	color_ui = rgb { 87 160 255 }
+}
+
+USA_america_navy2 = {
+	color = rgb { 20 133 237 }
+	color_ui = rgb { 87 160 255 }
+}
+
+USA_naval_serapis = {
+	color = rgb { 20 133 237 }
+	color_ui = rgb { 87 160 255 }
+}
+
+USA_naval_maine = {
 	color = rgb { 20 133 237 }
 	color_ui = rgb { 87 160 255 }
 }
@@ -3755,6 +3810,11 @@ BBR_SUNRA_GANG5 = {
 BBR_SUNRA_GANG6 = {
 	color = rgb { 145 92 131 }
 	color_ui = rgb {  145 92 131 }
+}
+
+BBR_SUNRA_GANG7 = {
+	color = rgb { 145 92 131 }
+	color_ui = rgb { 145 92 131 }
 }
 HUN_bay_puppet = {
 	color = rgb { 0 70 255 }

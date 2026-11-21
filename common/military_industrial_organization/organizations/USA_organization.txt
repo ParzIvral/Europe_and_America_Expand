@@ -677,21 +677,26 @@ USA_ford_organisation = { #Ford
 		available = { 
 			365 = { is_fully_controlled_by = FROM }
 			USA = { has_completed_focus = USA_production_capacity_on_assembly_line_has_exploded }
+			hidden_trigger = {
+				NOT = {
+					OR = {
+						is_mio_trait_completed = ford_upgrade_5_1
+						is_mio_trait_completed = ford_upgrade_2_1
+						is_mio_trait_completed = ford_upgrade_5_2
+						is_mio_trait_completed = ford_upgrade_2_2
+						is_mio_trait_completed = ford_upgrade_5_3
+						is_mio_trait_completed = ford_upgrade_2_3
+						is_mio_trait_completed = ford_upgrade_5_4
+						is_mio_trait_completed = ford_upgrade_2_4
+						is_mio_trait_completed = ford_upgrade_2_5
+					}
+				}
+			}
 		}
 
 		position = { x = 0 y = 2}
 		all_parents = { ford_upgrade_4 }
-		mutually_exclusive = {
-			ford_upgrade_5_1
-			ford_upgrade_2_1
-			ford_upgrade_5_2
-			ford_upgrade_2_2
-			ford_upgrade_5_3
-			ford_upgrade_2_3
-			ford_upgrade_5_4
-			ford_upgrade_2_4
-			ford_upgrade_2_5
-		}
+		mutually_exclusive = { ford_upgrade_2_5 }
 		on_complete = {
 			custom_effect_tooltip = USA_FORD_WILL_GROW			
 		}
@@ -716,21 +721,26 @@ USA_ford_organisation = { #Ford
 		available = { 
 			365 = { is_fully_controlled_by = FROM }
 			USA = { has_completed_focus = USA_production_capacity_on_assembly_line_has_exploded }
+			hidden_trigger = {
+				NOT = {
+					OR = {
+						is_mio_trait_completed = ford_upgrade_5_1
+						is_mio_trait_completed = ford_upgrade_2_1
+						is_mio_trait_completed = ford_upgrade_5_2
+						is_mio_trait_completed = ford_upgrade_2_2
+						is_mio_trait_completed = ford_upgrade_5_3
+						is_mio_trait_completed = ford_upgrade_2_3
+						is_mio_trait_completed = ford_upgrade_2_4
+						is_mio_trait_completed = ford_upgrade_5_5
+						is_mio_trait_completed = ford_upgrade_2_5
+					}
+				}
+			}
 		}
 
 		position = { x = 0 y = 2}
 		all_parents = { ford_upgrade_4 }
-		mutually_exclusive = {
-			ford_upgrade_5_1
-			ford_upgrade_2_1
-			ford_upgrade_5_2
-			ford_upgrade_2_2
-			ford_upgrade_5_3
-			ford_upgrade_2_3
-			ford_upgrade_2_4
-			ford_upgrade_5_5
-			ford_upgrade_2_5
-		}
+		mutually_exclusive = { ford_upgrade_2_4 }
 		on_complete = {
 			custom_effect_tooltip = USA_FORD_WILL_GROW			
 		}
@@ -755,21 +765,26 @@ USA_ford_organisation = { #Ford
 		available = { 
 			365 = { is_fully_controlled_by = FROM }
 			USA = { has_completed_focus = USA_production_capacity_on_assembly_line_has_exploded }
+			hidden_trigger = {
+				NOT = {
+					OR = {
+						is_mio_trait_completed = ford_upgrade_5_1
+						is_mio_trait_completed = ford_upgrade_2_1
+						is_mio_trait_completed = ford_upgrade_5_2
+						is_mio_trait_completed = ford_upgrade_2_2
+						is_mio_trait_completed = ford_upgrade_2_3
+						is_mio_trait_completed = ford_upgrade_5_4
+						is_mio_trait_completed = ford_upgrade_2_4
+						is_mio_trait_completed = ford_upgrade_5_5
+						is_mio_trait_completed = ford_upgrade_2_5
+					}
+				}
+			}
 		}
 
 		position = { x = 0 y = 2}
 		all_parents = { ford_upgrade_4 }
-		mutually_exclusive = {
-			ford_upgrade_5_1
-			ford_upgrade_2_1
-			ford_upgrade_5_2
-			ford_upgrade_2_2
-			ford_upgrade_2_3
-			ford_upgrade_5_4
-			ford_upgrade_2_4
-			ford_upgrade_5_5
-			ford_upgrade_2_5
-		}
+		mutually_exclusive = { ford_upgrade_2_3 }
 		on_complete = {
 			custom_effect_tooltip = USA_FORD_WILL_GROW			
 		}
@@ -794,21 +809,26 @@ USA_ford_organisation = { #Ford
 		available = { 
 			365 = { is_fully_controlled_by = FROM }
 			USA = {has_completed_focus = USA_production_capacity_on_assembly_line_has_exploded}
+			hidden_trigger = {
+				NOT = {
+					OR = {
+						is_mio_trait_completed = ford_upgrade_5_1
+						is_mio_trait_completed = ford_upgrade_2_1
+						is_mio_trait_completed = ford_upgrade_2_2
+						is_mio_trait_completed = ford_upgrade_5_3
+						is_mio_trait_completed = ford_upgrade_2_3
+						is_mio_trait_completed = ford_upgrade_5_4
+						is_mio_trait_completed = ford_upgrade_2_4
+						is_mio_trait_completed = ford_upgrade_5_5
+						is_mio_trait_completed = ford_upgrade_2_5
+					}
+				}
+			}
 		}
 
 		position = { x = 0 y = 2}
 		all_parents = { ford_upgrade_4 }
-		mutually_exclusive = {
-			ford_upgrade_5_1
-			ford_upgrade_2_1
-			ford_upgrade_2_2
-			ford_upgrade_5_3
-			ford_upgrade_2_3
-			ford_upgrade_5_4
-			ford_upgrade_2_4
-			ford_upgrade_5_5
-			ford_upgrade_2_5
-		}
+		mutually_exclusive = { ford_upgrade_2_2 }
 		on_complete = {
 			custom_effect_tooltip = USA_FORD_WILL_GROW			
 		}
@@ -832,21 +852,26 @@ USA_ford_organisation = { #Ford
 		available = { 
 			365 = { is_fully_controlled_by = FROM }
 			USA = { has_completed_focus = USA_production_capacity_on_assembly_line_has_exploded }
+			hidden_trigger = {
+				NOT = {
+					OR = {
+						is_mio_trait_completed = ford_upgrade_2_1
+						is_mio_trait_completed = ford_upgrade_5_2
+						is_mio_trait_completed = ford_upgrade_2_2
+						is_mio_trait_completed = ford_upgrade_5_3
+						is_mio_trait_completed = ford_upgrade_2_3
+						is_mio_trait_completed = ford_upgrade_5_4
+						is_mio_trait_completed = ford_upgrade_2_4
+						is_mio_trait_completed = ford_upgrade_5_5
+						is_mio_trait_completed = ford_upgrade_2_5
+					}
+				}
+			}
 		}
 
 		position = { x = 0 y = 2}
 		all_parents = { ford_upgrade_4 }
-		mutually_exclusive = {
-			ford_upgrade_2_1
-			ford_upgrade_5_2
-			ford_upgrade_2_2
-			ford_upgrade_5_3
-			ford_upgrade_2_3
-			ford_upgrade_5_4
-			ford_upgrade_2_4
-			ford_upgrade_5_5
-			ford_upgrade_2_5
-		}
+		mutually_exclusive = { ford_upgrade_2_1 }
 		on_complete = {
 			custom_effect_tooltip = USA_FORD_WILL_GROW			
 		}
@@ -888,6 +913,21 @@ USA_ford_organisation = { #Ford
 		available = { 
 			365 = { is_fully_controlled_by = FROM }
 			USA = { has_completed_focus = USA_A_big_leap_in_vertical_integration }
+			hidden_trigger = {
+				NOT = {
+					OR = {
+						is_mio_trait_completed = ford_upgrade_5_1
+						is_mio_trait_completed = ford_upgrade_2_1
+						is_mio_trait_completed = ford_upgrade_5_2
+						is_mio_trait_completed = ford_upgrade_2_2
+						is_mio_trait_completed = ford_upgrade_5_3
+						is_mio_trait_completed = ford_upgrade_2_3
+						is_mio_trait_completed = ford_upgrade_5_4
+						is_mio_trait_completed = ford_upgrade_2_4
+						is_mio_trait_completed = ford_upgrade_5_5
+					}
+				}
+			}
 		}
 
 		position = { x = 1 y = 2 }
@@ -895,17 +935,7 @@ USA_ford_organisation = { #Ford
 		on_complete = {
 			custom_effect_tooltip = USA_FORD_WILL_GROW
 		}
-		mutually_exclusive = {
-			ford_upgrade_5_1
-			ford_upgrade_2_1
-			ford_upgrade_5_2
-			ford_upgrade_2_2
-			ford_upgrade_5_3
-			ford_upgrade_2_3
-			ford_upgrade_5_4
-			ford_upgrade_2_4
-			ford_upgrade_5_5
-		}
+		mutually_exclusive = { ford_upgrade_5_5 }
 		all_parents = {
 			ford_upgrade_4
 		}
@@ -929,6 +959,21 @@ USA_ford_organisation = { #Ford
 		available = { 
 			365 = { is_fully_controlled_by = FROM }
 			USA = { has_completed_focus = USA_A_big_leap_in_vertical_integration }
+			hidden_trigger = {
+				NOT = {
+					OR = {
+						is_mio_trait_completed = ford_upgrade_5_1
+						is_mio_trait_completed = ford_upgrade_2_1
+						is_mio_trait_completed = ford_upgrade_5_2
+						is_mio_trait_completed = ford_upgrade_2_2
+						is_mio_trait_completed = ford_upgrade_5_3
+						is_mio_trait_completed = ford_upgrade_2_3
+						is_mio_trait_completed = ford_upgrade_5_4
+						is_mio_trait_completed = ford_upgrade_5_5
+						is_mio_trait_completed = ford_upgrade_2_5
+					}
+				}
+			}
 		}
 
 		position = { x = 1 y = 2 }
@@ -936,17 +981,7 @@ USA_ford_organisation = { #Ford
 		on_complete = {
 			custom_effect_tooltip = USA_FORD_WILL_GROW
 		}
-		mutually_exclusive = {
-			ford_upgrade_5_1
-			ford_upgrade_2_1
-			ford_upgrade_5_2
-			ford_upgrade_2_2
-			ford_upgrade_5_3
-			ford_upgrade_2_3
-			ford_upgrade_5_4
-			ford_upgrade_5_5
-			ford_upgrade_2_5
-		}
+		mutually_exclusive = { ford_upgrade_5_4 }
 		all_parents = {
 			ford_upgrade_4
 		}
@@ -970,6 +1005,21 @@ USA_ford_organisation = { #Ford
 		available = { 
 			365 = { is_fully_controlled_by = FROM }
 			USA = { has_completed_focus = USA_A_big_leap_in_vertical_integration }
+			hidden_trigger = {
+				NOT = {
+					OR = {
+						is_mio_trait_completed = ford_upgrade_5_1
+						is_mio_trait_completed = ford_upgrade_2_1
+						is_mio_trait_completed = ford_upgrade_5_2
+						is_mio_trait_completed = ford_upgrade_2_2
+						is_mio_trait_completed = ford_upgrade_5_3
+						is_mio_trait_completed = ford_upgrade_5_4
+						is_mio_trait_completed = ford_upgrade_2_4
+						is_mio_trait_completed = ford_upgrade_5_5
+						is_mio_trait_completed = ford_upgrade_2_5
+					}
+				}
+			}
 		}
 
 		position = { x = 1 y = 2 }
@@ -977,17 +1027,7 @@ USA_ford_organisation = { #Ford
 		on_complete = {
 			custom_effect_tooltip = USA_FORD_WILL_GROW
 		}
-		mutually_exclusive = {
-			ford_upgrade_5_1
-			ford_upgrade_2_1
-			ford_upgrade_5_2
-			ford_upgrade_2_2
-			ford_upgrade_5_3
-			ford_upgrade_5_4
-			ford_upgrade_2_4
-			ford_upgrade_5_5
-			ford_upgrade_2_5
-		}
+		mutually_exclusive = { ford_upgrade_5_3 }
 		all_parents = {
 			ford_upgrade_4
 		}
@@ -1011,6 +1051,21 @@ USA_ford_organisation = { #Ford
 		available = { 
 			365 = { is_fully_controlled_by = FROM }
 			USA = { has_completed_focus = USA_A_big_leap_in_vertical_integration }
+			hidden_trigger = {
+				NOT = {
+					OR = {
+						is_mio_trait_completed = ford_upgrade_5_1
+						is_mio_trait_completed = ford_upgrade_2_1
+						is_mio_trait_completed = ford_upgrade_5_2
+						is_mio_trait_completed = ford_upgrade_5_3
+						is_mio_trait_completed = ford_upgrade_2_3
+						is_mio_trait_completed = ford_upgrade_5_4
+						is_mio_trait_completed = ford_upgrade_2_4
+						is_mio_trait_completed = ford_upgrade_5_5
+						is_mio_trait_completed = ford_upgrade_2_5
+					}
+				}
+			}
 		}
 
 		position = { x = 1 y = 2 }
@@ -1018,17 +1073,7 @@ USA_ford_organisation = { #Ford
 		on_complete = {
 			custom_effect_tooltip = USA_FORD_WILL_GROW
 		}
-		mutually_exclusive = {
-			ford_upgrade_5_1
-			ford_upgrade_2_1
-			ford_upgrade_5_2
-			ford_upgrade_5_3
-			ford_upgrade_2_3
-			ford_upgrade_5_4
-			ford_upgrade_2_4
-			ford_upgrade_5_5
-			ford_upgrade_2_5
-		}
+		mutually_exclusive = { ford_upgrade_5_2 }
 		all_parents = {
 			ford_upgrade_4
 		}
@@ -1051,6 +1096,21 @@ USA_ford_organisation = { #Ford
 		available = { 
 			365 = { is_fully_controlled_by = FROM }
 			USA = { has_completed_focus = USA_A_big_leap_in_vertical_integration }
+			hidden_trigger = {
+				NOT = {
+					OR = {
+						is_mio_trait_completed = ford_upgrade_5_1
+						is_mio_trait_completed = ford_upgrade_5_2
+						is_mio_trait_completed = ford_upgrade_2_2
+						is_mio_trait_completed = ford_upgrade_5_3
+						is_mio_trait_completed = ford_upgrade_2_3
+						is_mio_trait_completed = ford_upgrade_5_4
+						is_mio_trait_completed = ford_upgrade_2_4
+						is_mio_trait_completed = ford_upgrade_5_5
+						is_mio_trait_completed = ford_upgrade_2_5
+					}
+				}
+			}
 		}
 
 		position = { x = 1 y = 2 }
@@ -1058,17 +1118,7 @@ USA_ford_organisation = { #Ford
 		on_complete = {
 			custom_effect_tooltip = USA_FORD_WILL_GROW
 		}
-		mutually_exclusive = {
-			ford_upgrade_5_1
-			ford_upgrade_5_2
-			ford_upgrade_2_2
-			ford_upgrade_5_3
-			ford_upgrade_2_3
-			ford_upgrade_5_4
-			ford_upgrade_2_4
-			ford_upgrade_5_5
-			ford_upgrade_2_5
-		}
+		mutually_exclusive = { ford_upgrade_5_1 }
 		all_parents = {
 			ford_upgrade_4
 		}

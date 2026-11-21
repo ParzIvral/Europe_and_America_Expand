@@ -2,21 +2,29 @@
 	USA_update_ndrc_idea_effect = {
 		if = {
 			limit = { has_idea = USA_NDRC_4 }
-			remove_ideas = { USA_NDRC USA_NDRC_2 USA_NDRC_3 }
+			hidden_effect = {
+				remove_ideas = { USA_NDRC USA_NDRC_2 USA_NDRC_3 }
+			}
 		}
 		else_if = {
 			limit = { has_idea = USA_NDRC_3 }
-			remove_ideas = { USA_NDRC USA_NDRC_2 USA_NDRC_3 }
+			hidden_effect = {
+				remove_ideas = { USA_NDRC USA_NDRC_2 USA_NDRC_3 }
+			}
 			add_ideas = USA_NDRC_4
 		}
 		else_if = {
 			limit = { has_idea = USA_NDRC_2 }
-			remove_ideas = { USA_NDRC USA_NDRC_2 }
+			hidden_effect = {
+				remove_ideas = { USA_NDRC USA_NDRC_2 }
+			}
 			add_ideas = USA_NDRC_3
 		}
 		else_if = {
 			limit = { has_idea = USA_NDRC }
-			remove_ideas = USA_NDRC
+			hidden_effect = {
+				remove_ideas = USA_NDRC
+			}
 			add_ideas = USA_NDRC_2
 		}
 		else = {
@@ -2240,3 +2248,69 @@
 			gui_dirty_change_cal = yes
 		}	
 	}
+
+# Run after the breakaway country receives its territory.
+USA_ACW_transfer_CSA_commanders = {
+	if = {
+		limit = { country_exists = CSA }
+		USA = {
+			if = {
+				limit = { has_character = USA_Smedley_Butler }
+				USA_Smedley_Butler = {
+					set_portraits = {
+						army = { large = "gfx/leaders/CSA/Portrait_CSA_smedly_butler_G.png" }
+					}
+					set_nationality = CSA
+				}
+			}
+			if = {
+				limit = { has_character = USA_Herbert_Charles_Heitke }
+				USA_Herbert_Charles_Heitke = {
+					set_portraits = {
+						army = { large = "gfx/leaders/CSA/Portrait_CSA_herbert_holdridge.png" }
+					}
+					set_nationality = CSA
+				}
+			}
+		}
+	}
+}
+
+USA_ACW_transfer_CAL_commanders = {
+	if = {
+		limit = { country_exists = CAL }
+		USA = {
+			every_character = {
+				limit = {
+					OR = {
+						is_character = USA_Walter_Krueger
+						is_character = USA_Lesley_J_McNair
+						is_character = USA_Henry_Arnold
+						is_character = USA_George_Marshall
+					}
+				}
+				set_nationality = CAL
+			}
+		}
+	}
+}
+
+USA_ACW_transfer_navy_coup_defectors = {
+	if = {
+		limit = { country_exists = WCC }
+		USA = {
+			every_character = {
+				limit = {
+					OR = {
+						is_character = USA_Lucian_Truscott
+						is_character = USA_Clarence_Huebner
+						is_character = USA_Geoffrey_Keyes
+						is_character = USA_Jonathan_M_Wainwright
+						is_character = USA_Oscar_Griswold
+					}
+				}
+				set_nationality = WCC
+			}
+		}
+	}
+}

@@ -188,6 +188,7 @@ add_namespace = usanew
 				set_country_flag = USA_reed_was_president
 			}
 			USA_release_CSA = yes
+			USA_ACW_transfer_CSA_commanders = yes
 			if = {
 				limit = {
 					has_country_flag = USA_President_Macarthur_1936
@@ -838,6 +839,7 @@ add_namespace = usanew
 		immediate = {
 			log = "[GetDateText]: [Root.GetName]: event ACW.5"
 			USA_release_CAL = yes
+			USA_ACW_transfer_CAL_commanders = yes
 		}
 
 		option = {
@@ -4108,9 +4110,6 @@ add_namespace = usanew
 			owns_state = 1349
 			owns_state = 1350
 			owns_state = 1273
-			NOT = {
-				has_country_flag = USA_fourty_nine_states
-			}
 		}
 
 		is_triggered_only = yes
@@ -4120,21 +4119,28 @@ add_namespace = usanew
 				trigger = {
 				NOT = {
 					has_cosmetic_tag = USA_america_navy1
+					has_cosmetic_tag = USA_america_navy1_49
+					has_cosmetic_tag = USA_america_navy1_50
+					has_cosmetic_tag = USA_america_navy1_51
 					has_cosmetic_tag = USA_america_navy2
+					has_cosmetic_tag = USA_naval_serapis
+					has_cosmetic_tag = USA_naval_maine
 					has_cosmetic_tag = USA_rockwell
 					}
 				}
 			set_country_flag = USA_fourty_nine_states
 			hidden_effect = {
 				if = {
-					limit = {
-						has_country_flag = USA_fifty_states
-					}
+					limit = { has_country_flag = USA_fifty_one_states }
+					set_cosmetic_tag = USA_america_51
+				}
+				else_if = {
+					limit = { 629 = { is_core_of = ROOT } }
 					set_cosmetic_tag = USA_america_50
-					else = {
-						set_cosmetic_tag = USA_america_49
-						set_country_flag = USA_fifty_states
-					}
+					set_country_flag = USA_fifty_states
+				}
+				else = {
+					set_cosmetic_tag = USA_america_49
 				}
 			}
 			add_political_power = 50
@@ -4202,19 +4208,26 @@ add_namespace = usanew
 		option = { # they are a state
 			name = USA.86.b
 				trigger = {
-				has_cosmetic_tag = USA_america_navy1
+				OR = {
+					has_cosmetic_tag = USA_america_navy1
+					has_cosmetic_tag = USA_america_navy1_49
+					has_cosmetic_tag = USA_america_navy1_50
+					has_cosmetic_tag = USA_america_navy1_51
+				}
 			}
 			set_country_flag = USA_fourty_nine_states
 			hidden_effect = {
 				if = {
-					limit = {
-						has_country_flag = USA_fifty_states
-					}
+					limit = { has_country_flag = USA_fifty_one_states }
+					set_cosmetic_tag = USA_america_navy1_51
+				}
+				else_if = {
+					limit = { 629 = { is_core_of = ROOT } }
 					set_cosmetic_tag = USA_america_navy1_50
-					else = {
-						set_cosmetic_tag = USA_america_navy1_49
-						set_country_flag = USA_fifty_states
-					}
+					set_country_flag = USA_fifty_states
+				}
+				else = {
+					set_cosmetic_tag = USA_america_navy1_49
 				}
 			}
 			add_political_power = 50
@@ -4284,6 +4297,8 @@ add_namespace = usanew
 				trigger = {
 					OR = {
 						has_cosmetic_tag = USA_america_navy2
+						has_cosmetic_tag = USA_naval_serapis
+						has_cosmetic_tag = USA_naval_maine
 						has_cosmetic_tag = USA_rockwell
 					}
 				}
@@ -4377,21 +4392,28 @@ add_namespace = usanew
 				trigger = {
 				NOT = {
 					has_cosmetic_tag = USA_america_navy1
+					has_cosmetic_tag = USA_america_navy1_49
+					has_cosmetic_tag = USA_america_navy1_50
+					has_cosmetic_tag = USA_america_navy1_51
 					has_cosmetic_tag = USA_america_navy2
+					has_cosmetic_tag = USA_naval_serapis
+					has_cosmetic_tag = USA_naval_maine
 					has_cosmetic_tag = USA_rockwell
 					}
 				}
 			set_country_flag = USA_fourty_nine_states
 			hidden_effect = {
 				if = {
-					limit = {
-						has_country_flag = USA_fifty_states
-					}
+					limit = { has_country_flag = USA_fifty_one_states }
+					set_cosmetic_tag = USA_america_51
+				}
+				else_if = {
+					limit = { 463 = { is_core_of = ROOT } }
 					set_cosmetic_tag = USA_america_50
-					else = {
-						set_cosmetic_tag = USA_america_49
-						set_country_flag = USA_fifty_states
-					}
+					set_country_flag = USA_fifty_states
+				}
+				else = {
+					set_cosmetic_tag = USA_america_49
 				}
 			}
 			add_political_power = 50
@@ -4411,19 +4433,26 @@ add_namespace = usanew
 		option = { # they are a state
 			name = USA.87.b
 				trigger = {
-				has_cosmetic_tag = USA_america_navy1
+				OR = {
+					has_cosmetic_tag = USA_america_navy1
+					has_cosmetic_tag = USA_america_navy1_49
+					has_cosmetic_tag = USA_america_navy1_50
+					has_cosmetic_tag = USA_america_navy1_51
+				}
 			}
 			set_country_flag = USA_fourty_nine_states
 			hidden_effect = {
 				if = {
-					limit = {
-						has_country_flag = USA_fifty_states
-					}
+					limit = { has_country_flag = USA_fifty_one_states }
+					set_cosmetic_tag = USA_america_navy1_51
+				}
+				else_if = {
+					limit = { 463 = { is_core_of = ROOT } }
 					set_cosmetic_tag = USA_america_navy1_50
-					else = {
-						set_cosmetic_tag = USA_america_navy1_49
-						set_country_flag = USA_fifty_states
-					}
+					set_country_flag = USA_fifty_states
+				}
+				else = {
+					set_cosmetic_tag = USA_america_navy1_49
 				}
 			}
 			add_political_power = 50
@@ -4445,6 +4474,8 @@ add_namespace = usanew
 				trigger = {
 				OR = {
 						has_cosmetic_tag = USA_america_navy2
+						has_cosmetic_tag = USA_naval_serapis
+						has_cosmetic_tag = USA_naval_maine
 						has_cosmetic_tag = USA_rockwell
 					}
 				}
@@ -4536,6 +4567,8 @@ add_namespace = usanew
 				trigger = {
 					OR = {
 						has_cosmetic_tag = USA_america_navy2
+						has_cosmetic_tag = USA_naval_serapis
+						has_cosmetic_tag = USA_naval_maine
 						has_cosmetic_tag = USA_rockwell
 					}
 			}
@@ -6502,6 +6535,17 @@ add_namespace = usanew
 
 		is_triggered_only = yes
 
+		trigger = {
+			NOT = {
+				OR = {
+					has_completed_focus = USA_Strike_the_heart_of_anarchism
+					has_completed_focus = USA_End_chaos_in_Great_Lakes_Region
+					has_country_flag = USA_avoid_civil_war_dp
+					has_country_flag = USA_second_round_talks_agreed
+				}
+			}
+		}
+
 		option = {
 			name = USA.71.a
 			add_stability = -0.05
@@ -7328,6 +7372,7 @@ add_namespace = usanew
 
 		trigger = {
 			tag = USA
+			has_country_flag = USA_President_Long_1936
 			NOT = { has_country_flag = USA_macarthur_coup }
 		}
 
@@ -8989,9 +9034,19 @@ add_namespace = usanew
 		picture = GFX_report_event_HOL_february_strike2
 
 		fire_only_once = yes
+		is_triggered_only = yes
 
 		trigger = {
 			tag = USA
+			has_idea = USA_new_year_strike_idea
+			NOT = {
+				OR = {
+					has_completed_focus = USA_Strike_the_heart_of_anarchism
+					has_completed_focus = USA_End_chaos_in_Great_Lakes_Region
+					has_country_flag = USA_avoid_civil_war_dp
+					has_country_flag = USA_second_round_talks_agreed
+				}
+			}
 			NOT = { has_country_flag = USA_macarthur_coup }
 			NOT = { has_global_flag = USA_civil_war_begun_flag }
 			NOT = { has_country_flag = USA_SPA_was_defeated }
@@ -9028,18 +9083,6 @@ add_namespace = usanew
 			sp_power_5_down_effect = yes
 			afp_power_5_down_effect = yes
 			add_ideas = USA_Relief_Bill
-			if = {
-				limit = {
-					has_idea = USA_new_year_strike_idea_2
-				}
-				swap_ideas = {
-					remove_idea = USA_new_year_strike_idea_2
-					add_idea = USA_new_year_strike_idea
-				}
-			}
-			else = {
-				remove_ideas = USA_new_year_strike_idea
-			}
 		}
 	}
 
@@ -9055,6 +9098,10 @@ add_namespace = usanew
 
 		option = {
 			name = USA.312.a
+			set_country_flag = USA_second_round_talks_agreed
+			remove_ideas = USA_new_year_strike_idea
+			remove_ideas = USA_new_year_strike_idea_2
+			remove_ideas = USA_new_year_strike_idea_3
 			add_stability = 0.03
 			add_authdem_to_coalition = yes
 			increase_ruling_party_popularity_by_3 = yes
@@ -9550,16 +9597,9 @@ add_namespace = usanew
 					long_name = USA_authoritarian_democrat_democracy_party_long
 					name = USA_authoritarian_democrat_democracy_party
 				}
-				add_country_leader_role = {
+				promote_character = {
 					character = USA_Richard_B_Russell
-					promote_leader = yes
-					country_leader = {
-						desc = POLITICS_RICHARD_RUSSELL_DESC
-						ideology = authdem_dixiecrat_subtype
-						traits = {
-							USA_jim_crows_champion
-						}
-					}
+					ideology = authdem_dixiecrat_subtype
 				}
 				if = {
 					limit = { has_dlc = "La Resistance" }
@@ -11357,16 +11397,9 @@ add_namespace = usanew
 					long_name = USA_authoritarian_democrat_democracy_party_long
 					name = USA_authoritarian_democrat_democracy_party
 				}
-				add_country_leader_role = {
+				promote_character = {
 					character = USA_Richard_B_Russell
-					promote_leader = yes
-					country_leader = {
-						desc = POLITICS_RICHARD_RUSSELL_DESC
-						ideology = authdem_dixiecrat_subtype
-					traits = {
-							USA_jim_crows_champion
-						}
-					}
+					ideology = authdem_dixiecrat_subtype
 				}
 				if = {
 					limit = { has_dlc = "La Resistance" }
@@ -12278,6 +12311,8 @@ add_namespace = usanew
 					has_country_flag = USA_dp_with_huey
 				}
 				afp_power_5_up_effect = yes
+				custom_effect_tooltip = USA_afp_monthly_power_decreases_5_tt
+				add_to_variable = { USA_afp_monthly_increase = -0.05 }
 				est_power_10_up_effect = yes
 				increase_ruling_party_popularity_by_3 = yes
 				set_country_flag = USA_fiscal_austerity_bill_was_passed
@@ -12398,6 +12433,11 @@ add_namespace = usanew
 			set_global_flag = USA_civil_war_avoided_flag
 			mark_focus_tree_layout_dirty = yes
 			set_country_flag = USA_avoid_civil_war_dp
+			remove_ideas = USA_new_year_strike_idea
+			remove_ideas = USA_new_year_strike_idea_2
+			remove_ideas = USA_new_year_strike_idea_3
+			remove_ideas = USA_syndicalist_strike_idea
+			remove_ideas = USA_syndicalist_strike_idea2
 			if = {
 				limit = { has_idea = USA_black_monday }
 				remove_ideas = USA_black_monday
@@ -12416,16 +12456,9 @@ add_namespace = usanew
 					long_name = USA_authoritarian_democrat_democracy_party_long
 					name = USA_authoritarian_democrat_democracy_party
 				}
-				add_country_leader_role = {
+				promote_character = {
 					character = USA_Richard_B_Russell
-					promote_leader = yes
-					country_leader = {
-						desc = POLITICS_RICHARD_RUSSELL_DESC
-						ideology = authdem_dixiecrat_subtype
-					traits = {
-							USA_jim_crows_champion
-						}
-					}
+					ideology = authdem_dixiecrat_subtype
 				}
 				if = {
 					limit = { has_dlc = "La Resistance" }
@@ -12449,18 +12482,18 @@ add_namespace = usanew
 				country_event = { id = USA.88 days = 700 random_days = 10  } #波多黎各成为美国一州？
 				country_event = { id = USA.89 days = 205 random_days = 10  } #顽石坝竣工
 			}
-			add_country_leader_role = {
+			promote_character = {
 				character = USA_John_Nance_Garner_2
-				country_leader = {
-					desc = POLITICS_JOHN_NANCE_GARNER_DESC
-					ideology = american_conservatism_subtype
-					traits = {
-						strict_austerity_adherent
-						cactus_jack
-						savior_of_america
+				ideology = american_conservatism_subtype
+			}
+			USA_John_Nance_Garner_2 = {
+				if = {
+					limit = { NOT = { has_trait = savior_of_america } }
+					add_country_leader_trait = {
+						ideology = american_conservatism_subtype
+						trait = savior_of_america
 					}
 				}
-				promote_leader = yes
 			}
 			hidden_effect = {
 				if = {
@@ -18777,7 +18810,7 @@ add_namespace = usanew
 		immediate = {log = "[GetDateText]: [Root.GetName]: event USA.605"}
 		title = USA.605.t
 		desc = USA.605.d
-		picture = GFX_CAL_legislature
+		picture = GFX_report_event_CAL_legislature
 
 		fire_only_once = yes
 		is_triggered_only = yes
@@ -20521,6 +20554,7 @@ add_namespace = usanew
 			OR = {
 				has_country_flag = USA_had_1940_election
 				has_global_flag = USA_civil_war_over_flag
+				has_global_flag = USA_civil_war_avoided_flag
 			}
 			NOT = { has_country_flag = USA_had_1944_election }
 			NOT = {
@@ -20744,13 +20778,15 @@ add_namespace = usanew
 					has_government = social_liberal
 				}
 				has_country_flag = USA_DEM_win_1940_election
+				NOT = { has_country_flag = USA_President_Garner_1940_flag }
 			}
 		}
 		desc = { #[GetYear]年民主党初选即将举行，有许多候选人希望成为总统候选人。代表们将挑选谁呢？
 			text = USA.705.d.not_president
 			trigger = {
-				NOT = {
-					has_country_flag = USA_DEM_win_1940_election
+				OR = {
+					NOT = { has_country_flag = USA_DEM_win_1940_election }
+					has_country_flag = USA_President_Garner_1940_flag
 				}
 			}
 		}
@@ -20765,6 +20801,7 @@ add_namespace = usanew
 			OR = {
 				has_country_flag = USA_had_1940_election
 				has_global_flag = USA_civil_war_over_flag
+				has_global_flag = USA_civil_war_avoided_flag
 			}
 			NOT = {
 				has_country_flag = USA_had_1944_election
@@ -20800,6 +20837,10 @@ add_namespace = usanew
 						has_country_flag = USA_DEM_win_1940_election
 						has_country_flag = USA_President_Smith_1940_flag
 					}
+					AND = {
+						has_country_flag = USA_DEM_win_1940_election
+						has_country_flag = USA_President_Garner_1940_flag
+					}
 				}
 			}
 			set_country_flag = USA_1944_democratic_primary_barkley
@@ -20821,6 +20862,10 @@ add_namespace = usanew
 						has_government = social_liberal
 						has_country_flag = USA_DEM_win_1940_election
 						has_country_flag = USA_President_Smith_1940_flag
+					}
+					AND = {
+						has_country_flag = USA_DEM_win_1940_election
+						has_country_flag = USA_President_Garner_1940_flag
 					}
 				}
 			}
@@ -20844,6 +20889,10 @@ add_namespace = usanew
 						has_country_flag = USA_DEM_win_1940_election
 						has_country_flag = USA_President_Smith_1940_flag
 					}
+					AND = {
+						has_country_flag = USA_DEM_win_1940_election
+						has_country_flag = USA_President_Garner_1940_flag
+					}
 				}
 			}
 			set_country_flag = USA_1944_democratic_primary_chandler
@@ -20865,6 +20914,10 @@ add_namespace = usanew
 						has_government = social_liberal
 						has_country_flag = USA_DEM_win_1940_election
 						has_country_flag = USA_President_Smith_1940_flag
+					}
+					AND = {
+						has_country_flag = USA_DEM_win_1940_election
+						has_country_flag = USA_President_Garner_1940_flag
 					}
 				}
 			}
@@ -20888,6 +20941,10 @@ add_namespace = usanew
 						has_country_flag = USA_DEM_win_1940_election
 						has_country_flag = USA_President_Smith_1940_flag
 					}
+					AND = {
+						has_country_flag = USA_DEM_win_1940_election
+						has_country_flag = USA_President_Garner_1940_flag
+					}
 				}
 			}
 			set_country_flag = USA_1944_democratic_primary_lucas
@@ -20910,6 +20967,10 @@ add_namespace = usanew
 						has_country_flag = USA_DEM_win_1940_election
 						has_country_flag = USA_President_Smith_1940_flag
 					}
+					AND = {
+						has_country_flag = USA_DEM_win_1940_election
+						has_country_flag = USA_President_Garner_1940_flag
+					}
 				}
 			}
 			set_country_flag = USA_1944_democratic_primary_thurmond
@@ -20923,6 +20984,7 @@ add_namespace = usanew
 					OR = {
 						has_country_flag = USA_President_Willkie_1940_flag
 						has_country_flag = USA_President_Smith_1940_flag
+						has_country_flag = USA_President_Garner_1940_flag
 					}
 				}
 			}
@@ -23260,6 +23322,43 @@ add_namespace = usanew
 				has_country_flag = USA_avoidcw_coup
 				has_country_flag = USA_Bradley_coup_Browder
 			}
+			# Require an eligible party with this cycle's nomination before opening the election.
+			OR = {
+				AND = {
+					has_country_flag = USA_progressives_exist
+					NOT  = {
+						has_country_flag = USA_deadlock_garner
+					}
+					has_country_flag = USA_has_nominated_PRO_1948
+				}
+				AND = {
+					has_country_flag = USA_republicans_exist
+					NOT  = {
+						has_country_flag = USA_deadlock_norris
+					}
+					NOT  = {
+						has_country_flag = USA_deadlock_garner
+					}
+					has_country_flag = USA_has_nominated_GOP_1948
+				}
+				AND = {
+					has_country_flag = USA_democrats_exist
+					NOT  = {
+						has_country_flag = USA_deadlock_norris
+					}
+					has_country_flag = USA_has_nominated_DEM_1948
+				}
+				AND = {
+					has_country_flag = USA_deadlock_garner
+					has_global_flag = USA_civil_war_avoided_flag
+					has_country_flag = USA_has_nominated_PP_1948
+				}
+				AND = {
+					has_country_flag = USA_deadlock_norris
+					has_global_flag = USA_civil_war_avoided_flag
+					has_country_flag = USA_has_nominated_NPP_1948
+				}
+			}
 		}
 
 		immediate = {
@@ -25038,6 +25137,43 @@ add_namespace = usanew
 				has_country_flag = USA_had_1952_election
 			}
 			NOT = { has_country_flag = USA_avoidcw_coup }
+			# Require an eligible party with this cycle's nomination before opening the election.
+			OR = {
+				AND = {
+					has_country_flag = USA_progressives_exist
+					NOT  = {
+						has_country_flag = USA_deadlock_garner
+					}
+					has_country_flag = USA_has_nominated_PRO_1952
+				}
+				AND = {
+					has_country_flag = USA_republicans_exist
+					NOT  = {
+						has_country_flag = USA_deadlock_norris
+					}
+					NOT  = {
+						has_country_flag = USA_deadlock_garner
+					}
+					has_country_flag = USA_has_nominated_GOP_1952
+				}
+				AND = {
+					has_country_flag = USA_democrats_exist
+					NOT  = {
+						has_country_flag = USA_deadlock_norris
+					}
+					has_country_flag = USA_has_nominated_DEM_1952
+				}
+				AND = {
+					has_country_flag = USA_deadlock_garner
+					has_global_flag = USA_civil_war_avoided_flag
+					has_country_flag = USA_has_nominated_PP_1952
+				}
+				AND = {
+					has_country_flag = USA_deadlock_norris
+					has_global_flag = USA_civil_war_avoided_flag
+					has_country_flag = USA_has_nominated_NPP_1952
+				}
+			}
 		}
 
 		immediate = {
@@ -28573,36 +28709,14 @@ add_namespace = usanew
 			add_manpower = -250
 			hidden_effect = {
 				remove_ideas = USA_army_navy_tensions_idea
-				every_unit_leader = {
-				limit = {
-						OR = {
-							has_id = 80 #Truscott
-							has_id = 64 #Huebner
-							has_id = 68 #Keyes
-							has_id = 70 #Wainwright
-							has_id = 82 #Griswold
-						}
-					}
-					set_nationality = WCC
-				}
+				USA_ACW_transfer_navy_coup_defectors = yes
 			}
 		}
 
 		option = { #我们不需要他们！
 			name = USA.904.b
 			hidden_effect = {
-				every_unit_leader = {
-				limit = {
-						OR = {
-							has_id = 80 #Truscott
-							has_id = 64 #Huebner
-							has_id = 68 #Keyes
-							has_id = 70 #Wainwright
-							has_id = 82 #Griswold
-						}
-					}
-					set_nationality = WCC
-				}
+				USA_ACW_transfer_navy_coup_defectors = yes
 			}
 			add_stability = -0.10
 			add_command_power = -20
@@ -33082,7 +33196,7 @@ add_namespace = usanew
 			custom_effect_tooltip = tooltip_white_line
 			custom_effect_tooltip = {
 				localization_key = tooltip_modify_dynmod
-				DYNMOD = USA_economic_dynamic_name
+				DYNMOD = USA_NRA_modifier
 			}
 			add_to_variable = {
 				USA_NRA_consumer_goods = 0.05
@@ -33099,7 +33213,7 @@ add_namespace = usanew
 			custom_effect_tooltip = tooltip_white_line
 			custom_effect_tooltip = {
 				localization_key = tooltip_modify_dynmod
-				DYNMOD = USA_economic_dynamic_name
+				DYNMOD = USA_NRA_modifier
 			}
 			add_to_variable = {
 				USA_NRA_political_power = -0.05
@@ -33458,7 +33572,7 @@ add_namespace = usanew
 			custom_effect_tooltip = tooltip_white_line
 			custom_effect_tooltip = {
 				localization_key = tooltip_modify_dynmod
-				DYNMOD = USA_economic_dynamic_name
+				DYNMOD = USA_NRA_modifier
 			}
 			add_to_variable = {
 				USA_NRA_political_power = 0.05
@@ -33471,7 +33585,7 @@ add_namespace = usanew
 			custom_effect_tooltip = tooltip_white_line
 			custom_effect_tooltip = {
 				localization_key = tooltip_modify_dynmod
-				DYNMOD = USA_economic_dynamic_name
+				DYNMOD = USA_NRA_modifier
 			}
 			add_to_variable = {
 				USA_NRA_consumer_goods = -0.05
@@ -33500,7 +33614,7 @@ add_namespace = usanew
 			custom_effect_tooltip = tooltip_white_line
 			custom_effect_tooltip = {
 				localization_key = tooltip_modify_dynmod
-				DYNMOD = USA_economic_dynamic_name
+				DYNMOD = USA_NRA_modifier
 			}
 			add_to_variable = {
 				USA_NRA_research_speed = -0.025
@@ -33513,7 +33627,7 @@ add_namespace = usanew
 			custom_effect_tooltip = tooltip_white_line
 			custom_effect_tooltip = {
 				localization_key = tooltip_modify_dynmod
-				DYNMOD = USA_economic_dynamic_name
+				DYNMOD = USA_NRA_modifier
 			}
 			add_to_variable = {
 				USA_NRA_research_speed = -0.05
@@ -35336,7 +35450,7 @@ add_namespace = usanew
 		}
 
 		option = {
-			name = USA.1327.a
+			name = USA.1327.c
 			set_global_flag = USA_ask_mine_in_africa_and_saf
 			ENT = {
 				country_event = { # 美国盟友的要求
@@ -41999,32 +42113,41 @@ country_event = { # 美利坚的灭亡
 					}
 				}
 			}
-			promote_character = {
-				character = USA_CSA_Central_Committee
-				ideology = moderate_socialist_subtype
-			}
 			hidden_effect = {
-				add_country_leader_role = {
-					character = USA_CSA_Central_Committee
-					country_leader = {
-						desc = POLITICS_CSA_CENTRAL_COMITTEE_DESC
-						ideology = syndicalist_subtype
-						traits = {
-							our_right_to_survive
+				USA_CSA_Central_Committee = {
+					if = {
+						limit = { NOT = { has_ideology = moderate_socialist_subtype } }
+						add_country_leader_role = {
+							country_leader = {
+								desc = POLITICS_CSA_CENTRAL_COMITTEE_DESC
+								ideology = moderate_socialist_subtype
+								traits = { our_right_to_survive }
+							}
 						}
 					}
-					promote_leader = yes
-				}
-				add_country_leader_role = {
-					character = USA_CSA_Central_Committee
-					country_leader = {
-						desc = POLITICS_CSA_CENTRAL_COMITTEE_DESC
-						ideology = totalist_subtype
-						traits = {
-							our_right_to_survive
+					promote_character = { ideology = moderate_socialist_subtype }
+					if = {
+						limit = { NOT = { has_ideology = syndicalist_subtype } }
+						add_country_leader_role = {
+							country_leader = {
+								desc = POLITICS_CSA_CENTRAL_COMITTEE_DESC
+								ideology = syndicalist_subtype
+								traits = { our_right_to_survive }
+							}
 						}
 					}
-					promote_leader = yes
+					promote_character = { ideology = syndicalist_subtype }
+					if = {
+						limit = { NOT = { has_ideology = totalist_subtype } }
+						add_country_leader_role = {
+							country_leader = {
+								desc = POLITICS_CSA_CENTRAL_COMITTEE_DESC
+								ideology = totalist_subtype
+								traits = { our_right_to_survive }
+							}
+						}
+					}
+					promote_character = { ideology = totalist_subtype }
 				}
 			}
 			hidden_effect = {
@@ -42944,11 +43067,13 @@ country_event = { # 美利坚的灭亡
 		}
 		option = {
 			name = nimatron.30.c
+			trigger = { has_christian_government = no }
 			add_popularity = { ideology = syndicalist popularity = 0.03 }
 			add_political_power = 20
 		}
 		option = {
 			name = nimatron.30.e
+			trigger = { has_christian_government = no }
 			add_popularity = { ideology = totalist popularity = 0.03 }
 			add_political_power = 20
 		}
@@ -43150,3 +43275,87 @@ country_event = {
 		}
 	}
 }
+
+	country_event = { # Naval flag selection
+		id = ustates.3249
+		title = ustates.3249.t
+		desc = ustates.3249.d
+		picture = GFX_event_USA_naval_flags
+
+		is_triggered_only = yes
+		fire_only_once = yes
+
+		immediate = { log = "[GetDateText]: [Root.GetName]: event ustates.3249" }
+
+		option = {
+			name = ustates.3249.a
+			add_political_power = 15
+			if = {
+				limit = { has_country_flag = USA_fifty_one_states }
+				set_cosmetic_tag = USA_america_51
+			}
+			else_if = {
+				limit = {
+					463 = { is_core_of = ROOT }
+					629 = { is_core_of = ROOT }
+				}
+				set_cosmetic_tag = USA_america_50
+			}
+			else_if = {
+				limit = {
+					OR = {
+						has_country_flag = USA_fourty_nine_states
+						463 = { is_core_of = ROOT }
+						629 = { is_core_of = ROOT }
+					}
+				}
+				set_cosmetic_tag = USA_america_49
+			}
+			else = {
+				drop_cosmetic_tag = yes
+			}
+		}
+		option = {
+			name = ustates.3249.b
+			add_political_power = 15
+			set_cosmetic_tag = USA_america_navy2
+		}
+		option = {
+			name = ustates.3249.c
+			add_political_power = 15
+			if = {
+				limit = { has_country_flag = USA_fifty_one_states }
+				set_cosmetic_tag = USA_america_navy1_51
+			}
+			else_if = {
+				limit = {
+					463 = { is_core_of = ROOT }
+					629 = { is_core_of = ROOT }
+				}
+				set_cosmetic_tag = USA_america_navy1_50
+			}
+			else_if = {
+				limit = {
+					OR = {
+						has_country_flag = USA_fourty_nine_states
+						463 = { is_core_of = ROOT }
+						629 = { is_core_of = ROOT }
+					}
+				}
+				set_cosmetic_tag = USA_america_navy1_49
+			}
+			else = {
+				set_cosmetic_tag = USA_america_navy1
+			}
+		}
+		option = {
+			name = ustates.3249.e
+			add_political_power = 15
+			set_cosmetic_tag = USA_naval_serapis
+		}
+		option = {
+			name = ustates.3249.f
+			add_political_power = 15
+			set_cosmetic_tag = USA_naval_maine
+		}
+	}

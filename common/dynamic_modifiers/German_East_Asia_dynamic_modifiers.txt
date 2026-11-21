@@ -480,3 +480,206 @@ GEA_Jiaozhou_industrial_zone_modifier = {
 
 
 
+
+# Named state modifiers migrated from inline effects; intentionally no icon.
+GEA_schorner_labor_law_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_manpower = 0.1
+	monthly_population = -0.05
+	state_production_speed_buildings_factor = 0.05
+}
+
+GEA_urban_electrification_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_building_slots = 1
+	local_factory_energy_consumption = -0.15
+	local_factories = 0.1
+}
+
+GEA_eastern_railway_security_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_supplies = 0.12
+	local_supplies_for_controller = 0.05
+	enemy_attrition = 0.08
+}
+
+GEA_oriental_port_expansion_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	state_production_speed_dockyard_factor = 0.10
+	state_production_speed_naval_base_factor = 0.10
+}
+
+GEA_colonial_industrial_development_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	state_production_speed_industrial_complex_factor = 0.20
+	state_production_speed_arms_factory_factor = 0.20
+	state_production_speed_dockyard_factor = 0.20
+}
+
+GEA_priority_defense_zone_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_manpower = 0.15
+	local_org_regain = 0.1
+	local_supplies = 0.1
+	state_production_speed_bunker_factor = 0.10
+}
+
+GEA_cleared_rainforest_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_building_slots_factor = 0.1
+	local_manpower = -0.1
+}
+
+GEA_village_suppression_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	monthly_population = GEA_village_suppression_state_modifier_monthly_population
+}
+
+GEA_halong_tourism_infrastructure_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	state_production_speed_infrastructure_factor = 0.05
+}
+
+GEA_hue_tourism_development_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_building_slots = 1
+}
+
+GEA_angkor_tourism_development_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_building_slots = 1
+}
+
+GEA_eastern_express_infrastructure_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	state_production_speed_infrastructure_factor = 0.05
+}
+
+GEA_singapore_development_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	state_production_speed_buildings_factor = 0.1
+	state_production_speed_infrastructure_factor = 0.1
+	local_building_slots_factor = 0.1
+	monthly_population = 0.15
+}
+
+GEA_tin_royalty_agreement_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	state_resources_factor = 0.20
+}
+
+GEA_cameron_highlands_development_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	state_production_speed_infrastructure_factor = 0.05
+	local_building_slots = 1
+}
+
+GEA_borneo_integration_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_building_slots_factor = 0.2
+	production_speed_buildings_factor = 0.1
+	production_speed_arms_factory_factor = 0.05
+	production_speed_industrial_complex_factor = 0.05
+}
+
+GEA_brunei_crown_investment_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	state_production_speed_infrastructure_factor = 0.15
+	local_manpower = 0.15
+}
+
+GEA_north_borneo_chartered_development_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_org_regain = 0.075
+	local_building_slots = 1
+}
+
+GEA_brunei_water_village_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_building_slots_factor = 0.05
+	local_factories = 1
+	local_manpower = 0.1
+}
+
+GEA_intensive_mining_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_resources_factor = 0.20
+	production_speed_buildings_factor = 0.05
+	compliance_growth = -0.2
+}
+
+GEA_borneo_village_clearance_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	monthly_population = GEA_borneo_village_clearance_state_modifier_monthly_population
+	non_core_manpower = GEA_borneo_village_clearance_state_modifier_non_core_manpower
+}
+
+GEA_new_guinea_integration_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_building_slots_factor = 0.2
+	production_speed_buildings_factor = 0.1
+	production_speed_arms_factory_factor = 0.05
+	production_speed_industrial_complex_factor = 0.05
+}
+
+GEA_thyssen_mining_contracts_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_resources_factor = GEA_thyssen_mining_contracts_state_modifier_local_resources_factor
+}
+
+GEA_singapore_industrial_city_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_manpower = 0.05
+	local_building_slots = 3
+	state_production_speed_arms_factory_factor = 0.2
+}
+
+GEA_indochina_industrial_city_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_manpower = 0.05
+	local_building_slots = 1
+	state_production_speed_arms_factory_factor = 0.12
+}
+
+GEA_north_borneo_industrial_city_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_building_slots = 4
+	local_resources_factor = 0.12
+	state_production_speed_infrastructure_factor = 0.05
+	state_production_speed_arms_factory_factor = 0.05
+}
+
+GEA_east_borneo_industrial_city_state_modifier = {
+	enable = { always = yes }
+	remove_trigger = { always = no }
+	local_building_slots = 2
+	local_resources_factor = 0.2
+	state_production_speed_infrastructure_factor = 0.05
+	state_production_speed_arms_factory_factor = 0.05
+}

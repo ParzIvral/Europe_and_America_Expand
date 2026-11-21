@@ -70,14 +70,7 @@ GEA_pacify_indochina_decisions = {#平定印度支那
 			add_command_power = -10
 			FROM = {
 				set_state_flag = GEA_priority_defense_zone
-				add_state_modifier = {
-					modifier = {
-						local_manpower = 0.15
-						local_org_regain = 0.1
-						local_supplies = 0.1
-						state_production_speed_bunker_factor = 0.10
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_priority_defense_zone_state_modifier }
 				custom_effect_tooltip = GEA_designate_priority_defense_zone_effect_tt
 			}
 			add_to_variable = { GEA_priority_defense_zones_selected = 1 }
@@ -1613,12 +1606,7 @@ GEA_decisions = {#德属东亚殖民地决议
 			add_stability = 0.01
 			FROM = {
 				set_state_flag = GEA_rainforest_burned
-				add_state_modifier = {
-					modifier = {
-						local_building_slots_factor = 0.1
-						local_manpower = -0.1
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_cleared_rainforest_state_modifier }
 			}
 			custom_override_tooltip = {
 				tooltip = GEA_indochina_resistance_reduce_5_tt
@@ -1739,8 +1727,16 @@ GEA_decisions = {#德属东亚殖民地决议
 					}
 				}
 				add_manpower = -2000
-				add_state_modifier = {
-					modifier = { monthly_population = -0.05 }
+				custom_effect_tooltip = {
+					localization_key = tooltip_modify_dynmod
+					DYNMOD = GEA_village_suppression_state_modifier
+				}
+				add_to_variable = {
+					GEA_village_suppression_state_modifier_monthly_population = -0.05
+					tooltip = monthly_population_tt
+				}
+				hidden_effect = {
+					add_dynamic_modifier = { modifier = GEA_village_suppression_state_modifier }
 				}
 			}
 			add_stability = -0.02
@@ -2548,11 +2544,7 @@ GEA_decisions = {#德属东亚殖民地决议
 					level = 1
 					instant_build = yes
 				}
-				add_state_modifier = {
-					modifier = {
-						state_production_speed_infrastructure_factor = 0.05
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_halong_tourism_infrastructure_state_modifier }
 			}
 		}
 
@@ -2680,11 +2672,7 @@ GEA_decisions = {#德属东亚殖民地决议
 			add_stability = 0.03
 			add_popularity = { ideology = social_conservative popularity = 0.02 }
 			827 = {
-				add_state_modifier = {
-					modifier = {
-						local_building_slots = 1
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_hue_tourism_development_state_modifier }
 			}
 		}
 
@@ -2733,11 +2721,7 @@ GEA_decisions = {#德属东亚殖民地决议
 					level = 1
 					instant_build = yes
 				}
-				add_state_modifier = {
-					modifier = {
-						local_building_slots = 1
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_angkor_tourism_development_state_modifier }
 			}
 		}
 
@@ -2873,11 +2857,7 @@ GEA_decisions = {#德属东亚殖民地决议
 						state = 336 #新加坡
 					}
 				}
-				add_state_modifier = {
-					modifier = {
-						state_production_speed_infrastructure_factor = 0.05
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_eastern_express_infrastructure_state_modifier }
 			}
 		}
 
@@ -4346,24 +4326,10 @@ GEA_decisions = {#德属东亚殖民地决议
 				}
 			}
 			336 = {
-				add_state_modifier = {
-					modifier = {
-						state_production_speed_buildings_factor = 0.1
-						state_production_speed_infrastructure_factor = 0.1
-						local_building_slots_factor = 0.1
-						monthly_population = 0.15
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_singapore_development_state_modifier }
 			}
 			846 = {
-				add_state_modifier = {
-					modifier = {
-						state_production_speed_buildings_factor = 0.1
-						state_production_speed_infrastructure_factor = 0.1
-						local_building_slots_factor = 0.1
-						monthly_population = 0.15
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_singapore_development_state_modifier }
 			}
 		}
 	}
@@ -4490,11 +4456,7 @@ GEA_decisions = {#德属东亚殖民地决议
 		remove_effect = {
 			log = "[GetDateText]: [Root.GetName]: Decision remove GEA_hahl_tin_royalty_bargain"
 			846 = {
-				add_state_modifier = {
-					modifier = {
-						state_resources_factor = 0.20
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_tin_royalty_agreement_state_modifier }
 			}
 			add_resource = {
 				type = tungsten
@@ -4633,12 +4595,7 @@ GEA_decisions = {#德属东亚殖民地决议
 					level = 1
 					instant_build = yes
 				}
-				add_state_modifier = {
-					modifier = {
-						state_production_speed_infrastructure_factor = 0.05
-						local_building_slots = 1
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_cameron_highlands_development_state_modifier }
 			}
 		}
 
@@ -5165,14 +5122,7 @@ GEA_decisions = {#德属东亚殖民地决议
 				}
 				increase_state_category_by_one_level = yes
 				add_extra_state_shared_building_slots = 1
-				add_state_modifier = {
-					modifier = {
-						local_building_slots_factor = 0.2
-						production_speed_buildings_factor = 0.1
-						production_speed_arms_factory_factor = 0.05
-						production_speed_industrial_complex_factor = 0.05
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_borneo_integration_state_modifier }
 			}
 		}
 
@@ -5222,12 +5172,7 @@ GEA_decisions = {#德属东亚殖民地决议
 					level = 1
 					instant_build = yes
 				}
-				add_state_modifier = {
-					modifier = {
-						state_production_speed_infrastructure_factor = 0.15
-						local_manpower = 0.15
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_brunei_crown_investment_state_modifier }
 			}
 		}
 
@@ -5264,12 +5209,7 @@ GEA_decisions = {#德属东亚殖民地决议
 		remove_effect = {
 			log = "[GetDateText]: [Root.GetName]: Decision remove GEA_hahl_north_borneo_chartered_privileges"
 			828 = {
-				add_state_modifier = {
-					modifier = {
-						local_org_regain = 0.075
-						local_building_slots = 1
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_north_borneo_chartered_development_state_modifier }
 			}
 		}
 
@@ -5356,13 +5296,7 @@ GEA_decisions = {#德属东亚殖民地决议
 			add_to_variable = {GEA_Borneo_development = 1 }
 			add_political_power = 25
 			828 = {
-				add_state_modifier = {
-					modifier = {
-						local_building_slots_factor =  0.05
-						local_factories = 1
-						local_manpower = 0.1
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_brunei_water_village_state_modifier }
 			}
 		}
 
@@ -5662,13 +5596,7 @@ GEA_decisions = {#德属东亚殖民地决议
 						state = 334  #西加里曼丹
 					}
 				}
-				add_state_modifier = {
-					modifier = {
-						local_resources_factor = 0.20
-						production_speed_buildings_factor = 0.05
-						compliance_growth = -0.2
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_intensive_mining_state_modifier }
 			}
 		}
 
@@ -5785,11 +5713,20 @@ GEA_decisions = {#德属东亚殖民地决议
 					}
 				}
 				add_extra_state_shared_building_slots = 2
-				add_state_modifier = {
-					modifier = {
-						monthly_population = -0.1
-						non_core_manpower = -0.05
-					}
+				custom_effect_tooltip = {
+					localization_key = tooltip_modify_dynmod
+					DYNMOD = GEA_borneo_village_clearance_state_modifier
+				}
+				add_to_variable = {
+					GEA_borneo_village_clearance_state_modifier_monthly_population = -0.1
+					tooltip = monthly_population_tt
+				}
+				add_to_variable = {
+					GEA_borneo_village_clearance_state_modifier_non_core_manpower = -0.05
+					tooltip = non_core_manpower_tt
+				}
+				hidden_effect = {
+					add_dynamic_modifier = { modifier = GEA_borneo_village_clearance_state_modifier }
 				}
 			}
 		}
@@ -5839,14 +5776,7 @@ GEA_decisions = {#德属东亚殖民地决议
 				}
 				increase_state_category_by_one_level = yes
 				add_extra_state_shared_building_slots = 1
-				add_state_modifier = {
-					modifier = {
-						local_building_slots_factor = 0.2
-						production_speed_buildings_factor = 0.1
-						production_speed_arms_factory_factor = 0.05
-						production_speed_industrial_complex_factor = 0.05
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_new_guinea_integration_state_modifier }
 			}
 		}
 
@@ -28304,10 +28234,16 @@ GEA_josias_decisions = { #约西亚斯乞讨决议
 						state = 671
 					}
 				}
-				add_state_modifier = {
-					modifier = {
-						local_resources_factor = 0.15
-					}
+				custom_effect_tooltip = {
+					localization_key = tooltip_modify_dynmod
+					DYNMOD = GEA_thyssen_mining_contracts_state_modifier
+				}
+				add_to_variable = {
+					GEA_thyssen_mining_contracts_state_modifier_local_resources_factor = 0.15
+					tooltip = local_resources_factor_tt
+				}
+				hidden_effect = {
+					add_dynamic_modifier = { modifier = GEA_thyssen_mining_contracts_state_modifier }
 				}
 			}
 		}

@@ -37,6 +37,12 @@ ideas = {
 		USA_syndicalist_strike_idea = { #此起彼伏的野猫罢工
 			on_add = { log = "[GetDateText]: [Root.GetName]: add idea USA_syndicalist_strike_idea"}
 			allowed = { always = no }
+			cancel = {
+				OR = {
+					has_completed_focus = USA_End_chaos_in_Great_Lakes_Region
+					has_country_flag = USA_avoid_civil_war_dp
+				}
+			}
 			picture = USA_syndicalist_strike_idea
 			modifier = {
 				stability_factor = -0.05
@@ -97,6 +103,12 @@ ideas = {
 		USA_syndicalist_strike_idea2 = { #此起彼伏的野猫罢工
 			on_add = { log = "[GetDateText]: [Root.GetName]: add idea USA_syndicalist_strike_idea2"}
 			allowed = { always = no }
+			cancel = {
+				OR = {
+					has_completed_focus = USA_End_chaos_in_Great_Lakes_Region
+					has_country_flag = USA_avoid_civil_war_dp
+				}
+			}
 			modifier = {
 				stability_factor = -0.02
 				production_factory_max_efficiency_factor = -0.03
@@ -163,6 +175,13 @@ ideas = {
 		USA_new_year_strike_idea = {#新年罢工
 			on_add = { log = "[GetDateText]: [Root.GetName]: add idea USA_new_year_strike_idea"}
 			allowed = { always = no }
+			cancel = {
+				OR = {
+					has_completed_focus = USA_End_chaos_in_Great_Lakes_Region
+					has_country_flag = USA_avoid_civil_war_dp
+					has_country_flag = USA_second_round_talks_agreed
+				}
+			}
 			available = {
 				NOT = {
 					has_country_flag = USA_macarthur_coup
@@ -195,6 +214,13 @@ ideas = {
 		USA_new_year_strike_idea_2 = { #持续蔓延的新年罢工
 			on_add = { log = "[GetDateText]: [Root.GetName]: add idea USA_new_year_strike_idea_2"}
 			allowed = { always = no }
+			cancel = {
+				OR = {
+					has_completed_focus = USA_End_chaos_in_Great_Lakes_Region
+					has_country_flag = USA_avoid_civil_war_dp
+					has_country_flag = USA_second_round_talks_agreed
+				}
+			}
 			available = {
 				NOT = {
 					has_country_flag = USA_macarthur_coup
@@ -212,6 +238,13 @@ ideas = {
 		USA_new_year_strike_idea_3 = {#新年罢工声音渐熄
 			on_add = { log = "[GetDateText]: [Root.GetName]: add idea USA_new_year_strike_idea_3"}
 			allowed = { always = no }
+			cancel = {
+				OR = {
+					has_completed_focus = USA_End_chaos_in_Great_Lakes_Region
+					has_country_flag = USA_avoid_civil_war_dp
+					has_country_flag = USA_second_round_talks_agreed
+				}
+			}
 			available = {
 				NOT = {
 					has_country_flag = USA_macarthur_coup

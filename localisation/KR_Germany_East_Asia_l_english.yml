@@ -1098,6 +1098,35 @@
  sec_coal_steel_police:0 "Coal and Steel Policeman"
 
 # National Spirits
+ # State dynamic modifiers
+ GEA_schorner_labor_law_state_modifier:0 "Schorner's Labor Decree"
+ GEA_urban_electrification_state_modifier:0 "Urban Electrification"
+ GEA_eastern_railway_security_state_modifier:0 "Eastern Railway Security Network"
+ GEA_oriental_port_expansion_state_modifier:0 "East Asian Port Expansion"
+ GEA_colonial_industrial_development_state_modifier:0 "Colonial Industrial Development"
+ GEA_priority_defense_zone_state_modifier:0 "Priority Defense Zone"
+ GEA_cleared_rainforest_state_modifier:0 "Cleared Rainforest"
+ GEA_village_suppression_state_modifier:0 "Village Suppression"
+ GEA_halong_tourism_infrastructure_state_modifier:0 "Ha Long Bay Tourism Infrastructure"
+ GEA_hue_tourism_development_state_modifier:0 "Hue Imperial Tourism Development"
+ GEA_angkor_tourism_development_state_modifier:0 "Angkor Tourism Development"
+ GEA_eastern_express_infrastructure_state_modifier:0 "Eastern Express Transport Network"
+ GEA_singapore_development_state_modifier:0 "Singapore Regional Development"
+ GEA_tin_royalty_agreement_state_modifier:0 "Tin Royalty Agreement"
+ GEA_cameron_highlands_development_state_modifier:0 "Cameron Highlands Development"
+ GEA_borneo_integration_state_modifier:0 "Borneo Integration Program"
+ GEA_brunei_crown_investment_state_modifier:0 "Brunei Crown Investment"
+ GEA_north_borneo_chartered_development_state_modifier:0 "North Borneo Chartered Development"
+ GEA_brunei_water_village_state_modifier:0 "Brunei Water Village Development"
+ GEA_intensive_mining_state_modifier:0 "Intensive Mining Development"
+ GEA_borneo_village_clearance_state_modifier:0 "Borneo Village Clearance"
+ GEA_new_guinea_integration_state_modifier:0 "New Guinea Integration Program"
+ GEA_thyssen_mining_contracts_state_modifier:0 "Thyssen Mining Contracts"
+ GEA_singapore_industrial_city_state_modifier:0 "Singapore Industrial City"
+ GEA_indochina_industrial_city_state_modifier:0 "Indochinese Industrial Cities"
+ GEA_north_borneo_industrial_city_state_modifier:0 "North Borneo Industrial City"
+ GEA_east_borneo_industrial_city_state_modifier:0 "East Borneo Industrial City"
+
  GEA_colonial_nation:0 "Colonial Government"
  GEA_colonial_nation_desc:0 "German East Asia enjoys a measure of independence in dealing with its neighbours, but remains a colonial government at heart. Its machinery of state relies on German power to function and survive. Budgets are drawn up in Berlin, and its currency is tied directly to the German mark."
  GEA_colonial_question:0 "East Asian Colonial Government"
@@ -4481,3 +4510,15 @@
 
  EAE_BOOKMARK_OTHER_COUNTRIES:0 "Other Countries"
  EAE_BOOKMARK_SELECT_NATION:0 "Select a Nation"
+
+ # Generic details and quick-start tooltips
+ CLICK_DETAILS_CLICK:0 "§GClick§! for details"
+ CLICK_DETAILS_SHIFT_START:0 "§GShift+Click§! to start"
+ CLICK_DETAILS_ALT_START:0 "§GAlt+Click§! to start and keep this window open"
+ CLICK_DETAILS_CTRL:0 "§GCtrl+Click§! for details and keep others open"
+
+ stability_factor_tt:0 "$MODIFIER_STABILITY_FACTOR$ = $RIGHT|+=%1$"
+ land_reinforce_rate_tt:0 "$MODIFIER_LAND_REINFORCE_RATE$: $RIGHT|+=%1$"
+ army_armor_attack_factor_tt:0 "£attack_tank_texticon $MODIFIERS_ARMY_ARMOR_ATTACK_FACTOR$: $RIGHT|+=%1$"
+ army_armor_defence_factor_tt:0 "£defence_tank_texticon $MODIFIERS_ARMY_ARMOR_DEFENCE_FACTOR$: $RIGHT|+=%1$"
+ breakthrough_factor_tt:0 "£breakthrough_texticon $MODIFIER_BREAKTHROUGH$: $RIGHT|+=%1$"

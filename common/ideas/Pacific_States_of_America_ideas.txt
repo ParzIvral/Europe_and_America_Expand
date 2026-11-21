@@ -4458,7 +4458,7 @@ ideas = {
 		### 2ACW Debuff ###
 		CAL_Great_Western_Malaise1  = {
 			on_add = {log = "[GetDateText]: [Root.GetName]: add idea CAL_Great_Western_Malaise1"}
-			allowed = { NOT = { has_global_flag = CAl_peaceoutgang } }
+			allowed = { tag = CAL }
 			picture = CAL_western_malaise
 			modifier = {
 				army_morale_factor = -0.10
@@ -4470,7 +4470,7 @@ ideas = {
 		}
 		CAL_Great_Western_Malaise2  = {
 			on_add = {log = "[GetDateText]: [Root.GetName]: add idea CAL_Great_Western_Malaise2"}
-			allowed = { NOT = { has_global_flag = CAl_peaceoutgang } }
+			allowed = { tag = CAL }
 			picture = CAL_western_malaise
 			modifier = {
 				army_morale_factor = -0.05
@@ -4482,7 +4482,7 @@ ideas = {
 		}
 		CAL_Great_Western_Malaise3  = {
 			on_add = {log = "[GetDateText]: [Root.GetName]: add idea CAL_Great_Western_Malaise3"}
-			allowed = { NOT = { has_global_flag = CAl_peaceoutgang } }
+			allowed = { tag = CAL }
 			picture = CAL_western_malaise
 			modifier = {
 				army_morale_factor = -0.05
@@ -4493,7 +4493,7 @@ ideas = {
 		}
 		CAL_Great_Western_Malaise4  = {
 			on_add = {log = "[GetDateText]: [Root.GetName]: add idea CAL_Great_Western_Malaise4"}
-			allowed = { NOT = { has_global_flag = CAl_peaceoutgang } }
+			allowed = { tag = CAL }
 			picture = CAL_western_malaise
 			modifier = {
 				army_attack_factor = -0.10

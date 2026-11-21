@@ -8012,6 +8012,18 @@ focus_tree = {
 		y = 1
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus TEX_Silver_houses_all_over_country"
+			create_field_marshal = {
+				name = "Roy Zachary"
+				portrait_path = "gfx/leaders/TEX/Portrait_TEX_Roy_Zachary.png"
+				traits = {
+					politically_connected
+				}
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 1
+			}
 			add_power_balance_value = {
 				id = TEX_Pelley_bop
 				value = 0.05

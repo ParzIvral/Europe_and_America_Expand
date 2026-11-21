@@ -489,6 +489,7 @@ recruit_character = USA_Oscar_Griswold
 recruit_character = USA_Walter_Krueger
 recruit_character = USA_Adna_Chaffee
 recruit_character = USA_Dwight_D_Eisenhower
+recruit_character = USA_Dwight_D_Eisenhower_2
 recruit_character = USA_Daniel_Van_Voorhis
 recruit_character = USA_John_C_H_Lee
 recruit_character = USA_John_H_Hilldring

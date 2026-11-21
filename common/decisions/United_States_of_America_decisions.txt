@@ -5054,6 +5054,13 @@ USA_Civil_War_bop_category = { #挽救美利坚
 				clr_country_flag = USA_is_fighting_against_SPA
 			}
 			set_country_flag = USA_SPA_was_defeated
+			hidden_effect = {
+				remove_ideas = USA_new_year_strike_idea
+				remove_ideas = USA_new_year_strike_idea_2
+				remove_ideas = USA_new_year_strike_idea_3
+				remove_ideas = USA_syndicalist_strike_idea
+				remove_ideas = USA_syndicalist_strike_idea2
+			}
 			custom_effect_tooltip = USA_Eradicate_the_power_of_the_Socialist_Party_tt_2
 			add_political_power = 50
 			add_stability = 0.1

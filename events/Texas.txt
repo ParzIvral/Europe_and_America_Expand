@@ -4864,6 +4864,18 @@ country_event = { # 1941 Election
 			traits = {  }
 		}
 	}
+	option = {
+		name = TXS.53.e
+		ai_chance = { factor = 50 }
+		retire_country_leader = yes
+		create_country_leader = {
+			name = "Miriam A. 'Ma' Ferguson"
+			desc = "POLITICS_MIRAM_FERGUSON_DESC"
+			picture = "gfx/leaders/TXS/Portrait_Texas_Miriam_Ferguson.png"
+			expire = "1.1.1"
+			ideology = longism_subtype
+		}
+	}
 }
 
 country_event = { # 1941 Election
@@ -4886,6 +4898,23 @@ country_event = { # 1941 Election
 			country_event = {	
 				id = TXS.55 #Next Election
 				days = 1925
+			}
+			if = {
+				limit = { has_country_flag = TXS_1941_primary_ferguson }
+				create_country_leader = {
+					name = "Miriam A. 'Ma' Ferguson"
+					desc = "POLITICS_MIRAM_FERGUSON_DESC"
+					picture = "gfx/leaders/TXS/Portrait_Texas_Miriam_Ferguson.png"
+					expire = "1.1.1"
+					ideology = marlib_conservative_populism_subtype
+				}
+				create_country_leader = {
+					name = "Miriam A. 'Ma' Ferguson"
+					desc = "POLITICS_MIRAM_FERGUSON_DESC"
+					picture = "gfx/leaders/TXS/Portrait_Texas_Miriam_Ferguson.png"
+					expire = "1.1.1"
+					ideology = conservative_populism_subtype
+				}
 			}
 			if = {	
 				limit = { has_country_flag = TXS_1941_primary_stevenson }
@@ -7711,6 +7740,13 @@ country_event = { #Democratic Primary - 1941
 		name = TXS.96.c
 		set_country_flag = TXS_1941_primary_stevenson
 		set_country_flag = TXS_dem_primary_liberal
+	}
+	option = { # Ma Ferguson
+		name = TXS.96.e
+		set_country_flag = TXS_1941_primary_ferguson
+		set_country_flag = TXS_dem_primary_conservative
+		custom_effect_tooltip = if_candidate_elected_tt
+		custom_effect_tooltip = marlib_marlib_conservative_populism_subtype_swap_tt
 	}
 	option = {
 		trigger = { 

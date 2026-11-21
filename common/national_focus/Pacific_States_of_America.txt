@@ -17378,6 +17378,7 @@ focus_tree = {
 
 
 		completion_reward = {
+			CAL_Start_Separatist_Malaise = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_hughes_wins"
 			add_political_power = 50
 			hidden_effect = {
@@ -17408,6 +17409,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 
 		completion_reward = {
+			CAL_Malaise_Removal = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_house_council"
 			add_dynamic_modifier = { modifier = CAL_Council_of_Buisnessmen_idea  }
 
@@ -17472,6 +17474,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 
 		completion_reward = {
+			CAL_Malaise_Removal = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_let_us_fly_together"
 			add_ideas = CAL_The_aviation_industry
 			random_owned_state = {
@@ -17514,6 +17517,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 
 		completion_reward = {
+			CAL_Malaise_Removal = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_Big_Acquisition"
 			swap_ideas = {
 				remove_idea = CAL_The_aviation_industry
@@ -17571,6 +17575,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 
 		completion_reward = {
+			CAL_Malaise_Removal = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_The_aviator_of_Nevada"
 			add_country_leader_trait = CAL_the_king_of_flight
 			379 = {
@@ -18111,6 +18116,7 @@ focus_tree = {
 
 
 		completion_reward = {
+			CAL_Start_Separatist_Malaise = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_Disney_wins"
 			add_ideas = CAL_farsighted_nation
 		}
@@ -18135,6 +18141,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 
 		completion_reward = {
+			CAL_Malaise_Removal = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_Disney_Security_Force"
 			add_manpower = 2500
 			add_war_support = 0.03
@@ -18161,6 +18168,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 
 		completion_reward = {
+			CAL_Malaise_Removal = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_we_start"
 			every_owned_state = {
 				add_building_construction = {
@@ -18208,6 +18216,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 
 		completion_reward = {
+			CAL_Malaise_Removal = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_Abandon_the_ills_of_democracy"
 			add_authdem_to_coalition = yes
 			add_natpop_to_coalition = yes
@@ -18321,6 +18330,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 
 		completion_reward = {
+			CAL_Malaise_Removal = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_disney_propaganda"
 			add_ideas = CAL_art_of_propaganda_idea
 			add_war_support = 0.1
@@ -18671,6 +18681,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
+			CAL_Start_Separatist_Malaise = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_asio_wins"
 			custom_effect_tooltip = unlock_focuses
 		}
@@ -18695,6 +18706,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 
 		completion_reward = {
+			CAL_Malaise_Removal = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_Pacific_shipping_lane"
 			unlock_decision_category_tooltip = CAL_asio_decision_category
 			add_opinion_modifier = {
@@ -18732,6 +18744,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 
 		completion_reward = {
+			CAL_Malaise_Removal = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_Connect_Jap"
 			custom_effect_tooltip = CAL_Connect_Jap_tt
 			add_to_variable = { CAL_TOKYO_attitude = 1 }
@@ -18763,6 +18776,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 
 		completion_reward = {
+			CAL_Malaise_Removal = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_the_immigration_wave"
 			unlock_decision_tooltip = CAL_Open_immigration_restrictions
 			add_stability = -0.08
@@ -18862,6 +18876,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 
 		completion_reward = {
+			CAL_Malaise_Removal = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_Follow_pro_Japanese_groups"
 			random_owned_state = {
 				add_extra_state_shared_building_slots = 3
@@ -19683,6 +19698,7 @@ focus_tree = {
 
 
 		completion_reward = {
+			CAL_Start_Separatist_Malaise = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_Norton_wins"
 			custom_effect_tooltip = unlock_focuses
 		}
@@ -19707,6 +19723,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 
 		completion_reward = {
+			CAL_Malaise_Removal = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_Quell_the_riot"
 			add_stability = 0.1
 			increase_ruling_party_popularity_by_10 = yes
@@ -19736,6 +19753,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 
 		completion_reward = {
+			CAL_Malaise_Removal = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_Awaken_old_memories"
 			add_political_power = 75			
 			add_ideas = CAL_Norton_Legacy
@@ -19775,6 +19793,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 
 		completion_reward = {
+			CAL_Malaise_Removal = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_Crown_Norton_II"
 			custom_effect_tooltip = CAL_Norton_will_be_Crowned
 			country_event = {
@@ -19816,6 +19835,7 @@ focus_tree = {
 		cancel_if_invalid = yes
 
 		completion_reward = {
+			CAL_Malaise_Removal = yes
 			log = "[GetDateText]: [Root.GetName]: Focus CAL_royal_titles"
 			add_ideas = CAL_Nobility_idea
 			country_event = {

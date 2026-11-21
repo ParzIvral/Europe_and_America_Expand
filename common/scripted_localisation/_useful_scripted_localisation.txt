@@ -3457,6 +3457,20 @@ defined_text = {
 
 	text = {
 		trigger = {
+			has_country_leader_ideology = marlib_conservative_populism_subtype
+		}
+		localization_key = marlib_conservative_populism_subtype
+	}
+
+	text = {
+		trigger = {
+			has_country_leader_ideology = marlib_right_technocracy_subtype
+		}
+		localization_key = marlib_right_technocracy_subtype
+	}
+
+	text = {
+		trigger = {
 			has_country_leader_ideology = social_conservative_subtype
 		}
 		localization_key = social_conservative_subtype
@@ -4546,6 +4560,13 @@ defined_text = {
 
 	text = {
 		trigger = {
+			has_country_leader_ideology = authdem_odriismo_subtype
+		}
+		localization_key = authdem_odriismo_subtype
+	}
+
+	text = {
+		trigger = {
 			has_country_leader_ideology = paternal_autocrat_subtype
 		}
 		localization_key = paternal_autocrat_subtype
@@ -5221,6 +5242,13 @@ defined_text = {
 			has_country_leader_ideology = pataut_prussian_constitutionalism_subtype
 		}
 		localization_key = pataut_prussian_constitutionalism_subtype
+	}
+
+	text = {
+		trigger = {
+			has_country_leader_ideology = odriismo_subtype
+		}
+		localization_key = odriismo_subtype
 	}
 
 	text = {

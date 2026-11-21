@@ -10078,13 +10078,7 @@ add_namespace = GEA_news
 					level = 2
 					instant_build = yes
 				}
-				add_state_modifier = {
-					modifier = { 
-						local_manpower = 0.05
-						local_building_slots = 3
-						state_production_speed_arms_factory_factor = 0.2
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_singapore_industrial_city_state_modifier }
 			}
 		}
 		option = {
@@ -10117,22 +10111,10 @@ add_namespace = GEA_news
 				}
 			}
 			857 = {
-				add_state_modifier = {
-					modifier = {
-						local_manpower = 0.05
-						local_building_slots = 1
-						state_production_speed_arms_factory_factor = 0.12
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_indochina_industrial_city_state_modifier }
 			}
 			671 = {
-				add_state_modifier = {
-					modifier = {
-						local_manpower = 0.05
-						local_building_slots = 1
-						state_production_speed_arms_factory_factor = 0.12
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_indochina_industrial_city_state_modifier }
 			}
 		}
 		option = {
@@ -10169,24 +10151,10 @@ add_namespace = GEA_news
 				}
 			}
 			333 = {
-				add_state_modifier = {
-					modifier = {
-						local_building_slots = 4
-						local_resources_factor = 0.12
-						state_production_speed_infrastructure_factor = 0.05
-						state_production_speed_arms_factory_factor = 0.05
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_north_borneo_industrial_city_state_modifier }
 			}
 			828 = {
-				add_state_modifier = {
-					modifier = {
-						local_building_slots = 2
-						local_resources_factor = 0.2
-						state_production_speed_infrastructure_factor = 0.05
-						state_production_speed_arms_factory_factor = 0.05
-					}
-				}
+				add_dynamic_modifier = { modifier = GEA_east_borneo_industrial_city_state_modifier }
 			}
 		}
 	}

@@ -1014,9 +1014,18 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus USA_Strike_the_heart_of_anarchism"
 			est_power_5_up_effect = yes
-			swap_ideas = {
-				remove_idea = USA_new_year_strike_idea
-				add_idea = USA_new_year_strike_idea_3
+			if = {
+				limit = {
+					OR = {
+						has_idea = USA_new_year_strike_idea
+						has_idea = USA_new_year_strike_idea_2
+						has_idea = USA_new_year_strike_idea_3
+					}
+				}
+				remove_ideas = USA_new_year_strike_idea
+				remove_ideas = USA_new_year_strike_idea_2
+				remove_ideas = USA_new_year_strike_idea_3
+				add_ideas = USA_new_year_strike_idea_3
 			}
 			if = {
 				limit = {
@@ -1103,8 +1112,11 @@ focus_tree = {
 				USA_sp_monthly_increase = -0.05
 			}
 			custom_effect_tooltip = USA_sp_monthly_power_decreases_5_tt
+			remove_ideas = USA_new_year_strike_idea
+			remove_ideas = USA_new_year_strike_idea_2
 			remove_ideas = USA_new_year_strike_idea_3
 			remove_ideas = USA_syndicalist_strike_idea
+			remove_ideas = USA_syndicalist_strike_idea2
 		}
 	}
 	focus = {#发掘乡村的财富
@@ -16673,13 +16685,7 @@ focus_tree = {
 				limit = {
 					is_core_of = USA
 				}
-				add_state_modifier = {
-					modifier = {
-						army_speed_factor_for_controller = 0.1
-						enemy_attrition = 0.05
-						local_org_regain = 0.1
-					}
-				}				
+				add_dynamic_modifier = { modifier = USA_patriotic_youth_defense_state_modifier }
 			}
 			set_variable = {
 				USA_junta_temp_var = USA_junta_military_speed
@@ -17922,12 +17928,7 @@ focus_tree = {
 						state = 357
 					}
 				}
-				add_state_modifier = {
-					modifier = { 
-						local_manpower = 0.2
-						local_resources_factor = 0.15
-					}
-				}
+				add_dynamic_modifier = { modifier = USA_new_england_development_state_modifier }
 			}
 		}
 	}
@@ -18137,12 +18138,7 @@ focus_tree = {
 						state = 357
 					}
 				}
-				add_state_modifier = {
-					modifier = {
-						mobilization_speed = 0.05
-						recruitable_population_factor = 0.10
-					}
-				}
+				add_dynamic_modifier = { modifier = USA_new_england_civic_mobilization_state_modifier }
 			}
 			country_event = {
 				id = USA.1022 #探访新英格兰文化
@@ -18187,12 +18183,7 @@ focus_tree = {
 						state = 357
 					}
 				}
-				add_state_modifier = {
-					modifier = {
-						local_factories = 0.15
-						local_resources = 0.1
-					}
-				}
+				add_dynamic_modifier = { modifier = USA_new_england_industrial_crown_state_modifier }
 			}
 			custom_effect_tooltip = tooltip_white_line
 			custom_effect_tooltip = {
@@ -19108,13 +19099,7 @@ focus_tree = {
 					level = 1
 					instant_build = yes
 				}
-				add_state_modifier = {
-					modifier = {
-						local_manpower = 0.2
-						local_supplies = 0.3
-						state_production_speed_buildings_factor = 0.15
-					}
-				}
+				add_dynamic_modifier = { modifier = USA_new_york_reconstruction_state_modifier }
 			}
 		}
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -19145,13 +19130,7 @@ focus_tree = {
 					level = 1
 					instant_build = yes
 				}
-				add_state_modifier = {
-					modifier = {
-						attrition_for_controller = -0.15
-						local_factory_energy_consumption = -0.35
-						mobilization_speed = 0.1
-					}
-				}
+				add_dynamic_modifier = { modifier = USA_new_york_urban_renewal_state_modifier }
 				#increase_state_category_by_one_level = yes
 			}
 			
@@ -19179,12 +19158,7 @@ focus_tree = {
 			add_stability = 0.02
 			increase_ruling_party_popularity_by_3 = yes
 			358 = {
-				add_state_modifier = {
-					modifier = {
-						resistance_damage_to_garrison = -0.5
-						recruitable_population_factor = 0.3
-					}
-				}
+				add_dynamic_modifier = { modifier = USA_new_york_security_state_modifier }
 			}
 			country_event = {
 				id = USA.1017
@@ -19218,12 +19192,7 @@ focus_tree = {
 					level = 1
 					instant_build = yes
 				}
-				add_state_modifier = {
-					modifier = {
-						local_factories = 0.1
-						local_building_slots_factor = 0.1
-					}
-				}
+				add_dynamic_modifier = { modifier = USA_fifth_avenue_commercial_growth_state_modifier }
 			}
 			custom_effect_tooltip = tooltip_white_line
 			custom_effect_tooltip = {
@@ -19310,11 +19279,7 @@ focus_tree = {
 			log = "[GetDateText]: [Root.GetName]: Focus USA_We_reach_straight_to_the_clouds"
 			358 = {
 				add_extra_state_shared_building_slots = 4
-				add_state_modifier = {
-					modifier = {
-						state_production_speed_buildings_factor = 0.1
-					}
-				}
+				add_dynamic_modifier = { modifier = USA_skyscraper_construction_state_modifier }
 			}
 		}
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -19372,11 +19337,7 @@ focus_tree = {
 			add_popularity = { ideology = social_democrat popularity = 0.02 }
 			add_popularity = { ideology = social_liberal popularity = 0.03 }
 			358 = {
-				add_state_modifier = {
-					modifier = {
-						local_org_regain = 0.05
-					}
-				}
+				add_dynamic_modifier = { modifier = USA_broadway_cultural_revival_state_modifier }
 			}
 			custom_effect_tooltip = tooltip_white_line
 			custom_effect_tooltip = {
@@ -19439,11 +19400,7 @@ focus_tree = {
 					level = 2
 					instant_build = yes
 				}
-				add_state_modifier = {
-					modifier = {
-						local_manpower = 0.2
-					}
-				}
+				add_dynamic_modifier = { modifier = USA_new_york_immigration_state_modifier }
 				
 			}
 		}
@@ -19495,13 +19452,7 @@ focus_tree = {
 					instant_build = yes
 					province = 859
 				}
-				add_state_modifier = {
-					modifier = {
-						state_coastal_bunker_max_level_terrain_limit = 5
-						state_production_speed_coastal_bunker_factor = 0.2
-						state_production_speed_naval_base_factor = 0.2
-					}
-				}
+				add_dynamic_modifier = { modifier = USA_atlantic_coastal_defense_state_modifier }
 				add_building_construction = {
 					type = naval_headquarters
 					level = 1
@@ -20760,7 +20711,6 @@ focus_tree = {
 				remove_idea = USA_Modern_Steel_Knight
 				add_idea = USA_Modern_Steel_Knight_2
 			}
-			custom_effect_tooltip = tooltip_white_line
 			custom_effect_tooltip = {
 				localization_key = tooltip_modify_dynmod
 				DYNMOD = USA_army_reform_dynamic_name
@@ -20776,15 +20726,6 @@ focus_tree = {
 			add_to_variable = {
 				USA_army_breakthrough_factor = 0.05
 				tooltip = breakthrough_factor_tt
-			}
-			if = {
-				limit = {
-					has_completed_focus = USA_The_supreme_order_from_MacArthur
-				}
-				custom_effect_tooltip = USA_Arm_soldiers_and_will_with_steel_tt_1
-			}
-			else = {
-				custom_effect_tooltip = USA_Arm_soldiers_and_will_with_steel_tt_2
 			}
 			if = {
 				limit = {
@@ -29956,6 +29897,9 @@ focus_tree = {
 				hidden_effect = {
 					country_event = { id = USA.908 days = 30 }
 				}
+			}
+			hidden_effect = {
+				country_event = { id = ustates.3249 days = 4 }
 			}
 		}
 	}
