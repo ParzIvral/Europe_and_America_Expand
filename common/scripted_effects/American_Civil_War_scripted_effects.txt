@@ -6790,13 +6790,11 @@ USA_resistance_black_nationalist_effect = {
 CAL_Start_Separatist_Malaise = {
 	if = {
 		limit = {
-			NOR = {
-				has_country_flag = CAL_separatist_malaise_started
-				has_idea = CAL_Great_Western_Malaise1
-				has_idea = CAL_Great_Western_Malaise2
-				has_idea = CAL_Great_Western_Malaise3
-				has_idea = CAL_Great_Western_Malaise4
-			}
+			NOT = { has_country_flag = CAL_separatist_malaise_started }
+			NOT = { has_idea = CAL_Great_Western_Malaise1 }
+			NOT = { has_idea = CAL_Great_Western_Malaise2 }
+			NOT = { has_idea = CAL_Great_Western_Malaise3 }
+			NOT = { has_idea = CAL_Great_Western_Malaise4 }
 		}
 		add_ideas = CAL_Great_Western_Malaise1
 	}

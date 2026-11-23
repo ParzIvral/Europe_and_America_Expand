@@ -14728,7 +14728,7 @@ defined_text = {
 		trigger = {
 			has_idea = FLN_Camille_Huysmans_hog_sde
 		}
-		localization_key = GFX_Portrait_Belgium_Corneille_Heymans
+		localization_key = GFX_idea_FLN_Camille_Huysmans_hog_sde
 	}
 
 	text = {

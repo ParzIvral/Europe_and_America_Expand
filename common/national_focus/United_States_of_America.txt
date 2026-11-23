@@ -14372,6 +14372,8 @@ focus_tree = {
 			focus = USA_America_was_reborn_here
 		}
 		available = {
+			NOT = { has_country_flag = USA_navy_flag }
+			NOT = { has_country_flag = USA_willoughby_countercoup }
 			OR = {
 				has_country_flag = macarthur_gives_up_power
 				has_country_flag = USA_mac_retreat

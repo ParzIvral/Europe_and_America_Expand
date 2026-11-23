@@ -2910,7 +2910,7 @@ guiTypes = {
 		iconType = {
 			name = "Camille_Huysmans"
 			position = { x = 8 y = 10 }
-			spriteType = "GFX_Portrait_Belgium_Corneille_Heymans"
+			spriteType = "GFX_idea_FLN_Camille_Huysmans_hog_sde"
 		}
 
 		iconType = {
