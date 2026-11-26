@@ -7901,6 +7901,13 @@ add_namespace = GEA_news
 				LEP = { owns_state = 613 controls_state = 613 }
 			}
 			set_country_flag = GEA_east_china_investment_unlocked
+			hidden_effect = {
+				if = {
+					limit = { has_guaranteed = LEP }
+					diplomatic_relation = { country = LEP relation = guarantee active = no }
+				}
+				add_ai_strategy = { type = protect id = LEP value = -2000 }
+			}
 		}
 		option = {
 			name = GEA.802.b

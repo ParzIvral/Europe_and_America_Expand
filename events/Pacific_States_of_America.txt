@@ -9056,7 +9056,7 @@ country_event = {# The Chief's Face
 
 	trigger = {
 	has_war_with = USA
-	OR = { has_completed_focus = CAL_patriotic_shorts has_completed_focus = CAL_art_of_propaganda  }
+	OR = { has_completed_focus = CAL_patriotic_shorts has_completed_focus = CAL_disney_propaganda  }
 	}
 
 	mean_time_to_happen = {
@@ -16814,7 +16814,7 @@ country_event = { #
 		add_war_support = 0.10
 		if = {
 		limit = {
-		has_completed_focus = CAL_begin_integration
+		has_completed_focus = CAL_The_beginning_of_cultural_integration
 		}
 		every_state = {
 			limit = {
@@ -18038,7 +18038,7 @@ country_event = { #event to shoot out USA
 			CAL = { puppet = USA }
 			if = {
 			limit = {
-			has_completed_focus = CAL_begin_integration
+			has_completed_focus = CAL_The_beginning_of_cultural_integration
 			}
 			USA = {
 				load_focus_tree = generic_focus
