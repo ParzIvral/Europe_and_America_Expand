@@ -2733,6 +2733,24 @@ add_namespace = TEX
 			add_political_power = 50
 			if = {
 				limit = {
+					has_country_flag = TEX_bingham_victory
+					has_country_leader = { character = TEX_Alfred_Mitchell_Bingham ruling_only = yes }
+				}
+				set_politics = {
+					ruling_party = radical_socialist
+					election_frequency = 48
+					elections_allowed = yes
+				}
+				hidden_effect = {
+					clr_country_flag = TEX_promote_TEX_Paul_H_Maloney
+					clr_country_flag = TEX_promote_TEX_Jim_Folsom
+					clr_country_flag = TEX_promote_TEX_Sid_McMath
+					clr_country_flag = TEX_promote_TEX_Bronson_M_Cutting
+					clr_country_flag = TEX_promote_TEX_Alfred_Mitchell_Bingham
+				}
+			}
+			else_if = {
+				limit = {
 					has_country_flag = AFP_Victory
 				}
 				if = {	#Gerald L.K. Smith
@@ -3153,6 +3171,12 @@ add_namespace = TEX
 				trigger = {
 					NOT = {
 						has_country_flag = AFP_Victory
+					}
+					NOT = {
+						AND = {
+							has_country_flag = TEX_bingham_victory
+							has_country_leader = { character = TEX_Alfred_Mitchell_Bingham ruling_only = yes }
+						}
 					}
 				}
 				if = {
@@ -5657,6 +5681,15 @@ add_namespace = TEX
 		}
 		title = unionstate.5104.t
 		desc = unionstate.5104.d
+
+		trigger = {
+			NOT = {
+				AND = {
+					has_country_flag = TEX_bingham_victory
+					has_country_leader = { character = TEX_Alfred_Mitchell_Bingham ruling_only = yes }
+				}
+			}
+		}
 
 		fire_only_once = yes
 			
