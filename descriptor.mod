@@ -15,5 +15,5 @@ dependencies={
 	"gerkx"
 }
 picture="Thumbnail.png"
-supported_version="1.20.0.0"
+supported_version="1.20.1.0"
 remote_file_id="3292449398"

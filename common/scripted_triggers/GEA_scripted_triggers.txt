@@ -429,6 +429,22 @@ GEA_liangguang_non_anti_concession_controller_trigger = {
 }
 
 #两广内战结算包括和平整合；开局尚未发生内战不算结算
+GEA_lec_commissioner_allows_annexation = {
+	country_exists = LEC
+	NOT = { has_global_flag = LEC_bankrupt }
+	LEC = {
+		has_country_flag = LEC_new_high_commissioner
+		NOR = {
+			has_country_flag = LEC_bankrupt
+			has_country_flag = LEC_dead_to_china
+		}
+		OR = {
+			has_country_leader = { name = "Siegmund Bodenheimer" ruling_only = yes }
+			has_country_leader = { name = "Norman Lockhart Smith" ruling_only = yes }
+		}
+	}
+}
+
 GEA_liangguang_civil_war_resolved_trigger = {
 	custom_trigger_tooltip = {
 		tooltip = GEA_liangguang_civil_war_resolved_tt

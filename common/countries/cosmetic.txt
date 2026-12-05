@@ -2519,6 +2519,11 @@ YUN_CHI_ROC = {
 	color_ui = rgb { 0 42 177 }
 }
 
+GEA_GXC_merchant_government = {
+	color = rgb { 227 207 142 }
+	color_ui = rgb { 255 255 155 }
+}
+
 GXC_Guangdong = {
 	color = rgb { 227 207 142 }
 	color_ui = rgb { 255 255 155 }

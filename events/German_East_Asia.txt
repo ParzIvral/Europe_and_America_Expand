@@ -9281,6 +9281,7 @@ add_namespace = GEA_news
 						long_name = GXC_market_liberal_party_long
 					}
 					promote_character = { character = GEA_Chen_Lianbo ideology = marlib_warlordism_subtype }
+					set_cosmetic_tag = GEA_GXC_merchant_government
 					hidden_effect = {
 						set_merchant_ministers = yes
 						GEA_Chen_Lianbo = { unit_leader_event = { id = GEA.841 days = 2 } }

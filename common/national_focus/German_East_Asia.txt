@@ -20579,7 +20579,14 @@ focus_tree = {
 				}
 				custom_trigger_tooltip = {
 					tooltip = GEA_japanese_legation_high_commissioner_tt
-					LEC = { has_country_leader = { name = "Katsuo Okazaki" ruling_only = yes } }
+					LEC = {
+						has_country_flag = LEC_new_high_commissioner
+						has_country_leader = { name = "Katsuo Okazaki" ruling_only = yes }
+					}
+				}
+				custom_trigger_tooltip = {
+					tooltip = GEA_friendly_legation_high_commissioner_tt
+					GEA_lec_commissioner_allows_annexation = yes
 				}
 			}
 		}
@@ -20590,6 +20597,10 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName]: Focus GEA_Seal_off_the_borders_of_other_countries"
 			if = {
+				limit = { GEA_lec_commissioner_allows_annexation = yes }
+				annex_country = { target = LEC }
+			}
+			else_if = {
 				limit = {
 					country_exists = LEC
 					NOT = { has_war_with = LEC }
