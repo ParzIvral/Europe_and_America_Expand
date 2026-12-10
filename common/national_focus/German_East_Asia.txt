@@ -19535,6 +19535,7 @@ focus_tree = {
 		available = {
 			country_exists = DEI
 		}			
+		bypass = { NOT = { country_exists = DEI } }
 
 		prerequisite = {
 			focus = GEA_Fleet_departure
@@ -19654,7 +19655,7 @@ focus_tree = {
 			factor = 25
 		}
 		available = {
-			NOT = { HOL = { is_in_faction_with = GER } }
+			GEA_rumphius_has_unowned_territory = yes
 		}			
 		mutually_exclusive = {
 			focus = GEA_Work_together_side_by_side

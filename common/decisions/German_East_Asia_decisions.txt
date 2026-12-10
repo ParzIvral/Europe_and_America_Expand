@@ -8640,48 +8640,36 @@ GEA_decisions = {#德属东亚殖民地决议
 		fire_only_once = yes
 
 		visible = {
-			OR = { has_country_flag = Dei_WAR_OPEN is_ai = yes }
+			OR = { has_country_flag = Dei_WAR_OPEN has_country_flag = Dei_OPEN is_ai = yes }
 			OR = {
 				has_completed_focus = GEA_The_travel_of_Rumphius
 				has_country_flag = GEA_rumphius_war_plan_unlocked
 			}
-			country_exists = DEI
+			GEA_rumphius_has_unowned_territory = yes
 		}
 		ai_will_do = { factor = 0 }
 		available = {
-			NOT = { has_war_with = DEI }
-			NOT = { GER = { has_war_with = DEI } }
-			NOT = { is_in_faction_with = DEI }
-			DEI = { NOT = { is_subject_of = GER } }
+			any_other_country = { GEA_rumphius_war_target = yes }
 		}
 		complete_effect = {
 			log = "[GetDateText]: [Root.GetName]: Decision GEA_War_operation_Rumphius"
 			hidden_effect = { add_command_power = -10 }
 		}
 		cancel_trigger = {
-			OR = {
-				has_war_with = DEI
-				GER = { has_war_with = DEI }
-				NOT = { country_exists = DEI }
-				DEI = { is_subject_of = GER }
-				is_in_faction_with = DEI
-			}
+			NOT = { any_other_country = { GEA_rumphius_war_target = yes } }
 		}
 		remove_effect = {
 			log = "[GetDateText]: [Root.GetName]: Decision remove GEA_War_operation_Rumphius"
-			if = {
-				limit = {
-					DEI = { exists = yes NOT = { is_subject_of = GER } }
-					NOT = { has_war_with = DEI }
-					NOT = { GER = { has_war_with = DEI } }
-					NOT = { is_in_faction_with = DEI }
-				}
-				hidden_effect = {
-					DEI = {
-						every_owned_state = { add_claim_by = ROOT }
+			every_other_country = {
+				limit = { GEA_rumphius_war_target = yes }
+				every_controlled_state = {
+					limit = {
+						GEA_rumphius_east_indies_state = yes
+						NOT = { is_owned_by = GEA }
 					}
+					add_claim_by = ROOT
 				}
-				declare_war_on = { target = DEI type = annex_everything }
+				ROOT = { declare_war_on = { target = PREV type = annex_everything } }
 			}
 		}
 	}
@@ -10105,6 +10093,8 @@ GEA_indochina_war_decisions = {#印支战争
 		cancel_trigger = {
 			OR = {
 				divisions_in_state = { state = 671 size < 3 }
+				NOT = { has_global_flag = GEA_Indochina_Uprising_Fired }
+				NOT = { country_exists = INC }
 				NOT = { has_war_with = INC }
 			}
 		}

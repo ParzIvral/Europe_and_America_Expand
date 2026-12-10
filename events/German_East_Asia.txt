@@ -1815,6 +1815,7 @@ add_namespace = GEA_news
 
 		option = { 
 			name = GEA.34.a
+			custom_effect_tooltip = GEA_rations_storage_outcome_tt
 			ai_chance = {
 				factor = 33
 			}
@@ -1828,6 +1829,7 @@ add_namespace = GEA_news
 		}
 		option = {
 			name = GEA.34.b
+			custom_effect_tooltip = GEA_rations_weight_outcome_tt
 			ai_chance = {
 				factor = 33
 			}
@@ -1841,6 +1843,7 @@ add_namespace = GEA_news
 		}
 		option = {
 			name = GEA.34.c
+			custom_effect_tooltip = GEA_rations_nutrition_outcome_tt
 			ai_chance = {
 				factor = 33
 			}
@@ -2495,6 +2498,12 @@ add_namespace = GEA_news
 			}
 			white_peace_with_TARGET = yes
 			hidden_effect = {
+				GEA = {
+					if = {
+						limit = { has_active_mission = GEA_maintain_Tonkin_control }
+						remove_mission = GEA_maintain_Tonkin_control
+					}
+				}
 				INC = {
 					country_event = {
 						id = GEA.45
@@ -2611,7 +2620,15 @@ add_namespace = GEA_news
 	}
 	country_event = { #我们在印度支那的胜利
 		id = GEA.47
-		immediate = { log = "[GetDateText]: [Root.GetName]: event GEA.47" }
+		immediate = {
+			log = "[GetDateText]: [Root.GetName]: event GEA.47"
+			GEA = {
+				if = {
+					limit = { has_active_mission = GEA_maintain_Tonkin_control }
+					remove_mission = GEA_maintain_Tonkin_control
+				}
+			}
+		}
 		title = GEA.47.t
 		desc = GEA.47.d
 

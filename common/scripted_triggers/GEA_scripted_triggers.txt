@@ -209,7 +209,15 @@ GEA_china_warlord_cannot_interact_trigger = { #能互动的
 			has_country_flag = GEA_german_coup_defeated # 政变失败禁用的
 			has_socialist_government = yes #国左的傻逼
 			has_government = radical_socialist
-			has_government = social_democrat
+			AND = {
+				has_government = social_democrat
+				NOT = {
+					AND = {
+						original_tag = GXC
+						has_country_leader = { name = "Chen Jiongming" ruling_only = yes }
+					}
+				}
+			}
 			is_ruled_by_left_kmt = yes #也是国左的傻逼
 			has_country_leader = { name = "Zhang Tianran" ruling_only = yes } #神棍
 			has_country_leader = { name = "Chen Mingshu" ruling_only = yes } #还是国左的傻逼
@@ -429,6 +437,48 @@ GEA_liangguang_non_anti_concession_controller_trigger = {
 }
 
 #两广内战结算包括和平整合；开局尚未发生内战不算结算
+GEA_rumphius_east_indies_state = {
+	OR = {
+		state = 334
+		state = 335
+		state = 667
+		state = 668
+		state = 669
+		state = 672
+		state = 673
+		state = 843
+		state = 1016
+		state = 1017
+		state = 1018
+		state = 1019
+		state = 1020
+		state = 1021
+		state = 1022
+		state = 1023
+		state = 1333
+	}
+}
+
+GEA_rumphius_has_unowned_territory = {
+	any_state = {
+		GEA_rumphius_east_indies_state = yes
+		NOT = { is_owned_by = GEA }
+	}
+}
+
+GEA_rumphius_war_target = {
+	exists = yes
+	NOT = { tag = GEA }
+	NOT = { has_war_with = GEA }
+	NOT = { is_in_faction_with = GEA }
+	NOT = { is_subject_of = GEA }
+	NOT = { is_subject_of = GER }
+	any_controlled_state = {
+		GEA_rumphius_east_indies_state = yes
+		NOT = { is_owned_by = GEA }
+	}
+}
+
 GEA_lec_commissioner_allows_annexation = {
 	country_exists = LEC
 	NOT = { has_global_flag = LEC_bankrupt }
